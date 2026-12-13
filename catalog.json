@@ -152,13 +152,13 @@
       "name": "Everything",
       "platforms": {
         "windows": {
-          "downloadUrl": "https://github.com/noelle-silva/fast-window-plugins-download/releases/download/veverything-0.1.9/everything-0.1.9-windows.zip",
-          "sha256": "34ded869ca2fe09a7f67c2ea586583eaacc27b01f672b0372aa76bc276f2d598",
-          "sizeBytes": 7192257
+          "downloadUrl": "https://github.com/noelle-silva/fast-window-plugins-download/releases/download/veverything-0.1.10/everything-0.1.10-windows.zip",
+          "sha256": "f269a5b9d517f110c473c148dd8624c3002cc6e4d40782762cf006908c2f0ad7",
+          "sizeBytes": 7243567
         }
       },
       "type": "desktop-app",
-      "version": "0.1.9"
+      "version": "0.1.10"
     },
     {
       "commands": [
@@ -449,7 +449,7 @@
     }
   ],
   "catalogVersion": 2,
-  "generatedAt": "2026-12-13T03:24:32.935239Z",
+  "generatedAt": "2026-12-13T03:45:05.6801221Z",
   "host": {
     "id": "fast-window",
     "name": "Fast Window",
