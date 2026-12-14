@@ -12,21 +12,21 @@
         }
       ],
       "description": "AI 绘图 v5 应用，支持绘图供应商与设置入口",
-      "displayMode": "default",
       "icon": {
-        "dataUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJBSSBEcmF3Ij4NCiAgPHJlY3QgeD0iNiIgeT0iNiIgd2lkdGg9IjUyIiBoZWlnaHQ9IjUyIiByeD0iMTQiIGZpbGw9IiNDMEE5RDkiIC8+DQogIDxnIGZpbGw9Im5vbmUiIHN0cm9rZT0iI0ZGRkZGRiIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPg0KICAgIDxwYXRoIGQ9Ik0yMiA0MmwyMi0yMiA2IDYtMjIgMjJIMjJ6IiAvPg0KICAgIDxwYXRoIGQ9Ik0zOCAxOGw4IDgiIC8+DQogICAgPHBhdGggZD0iTTIyIDQybDEwLTItOC04LTIgMTB6IiAvPg0KICA8L2c+DQo8L3N2Zz4NCg==",
+        "dataUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJBSSBEcmF3Ij4KICA8cmVjdCB4PSI2IiB5PSI2IiB3aWR0aD0iNTIiIGhlaWdodD0iNTIiIHJ4PSIxNCIgZmlsbD0iI0MwQTlEOSIgLz4KICA8ZyBmaWxsPSJub25lIiBzdHJva2U9IiNGRkZGRkYiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj4KICAgIDxwYXRoIGQ9Ik0yMiA0MmwyMi0yMiA2IDYtMjIgMjJIMjJ6IiAvPgogICAgPHBhdGggZD0iTTM4IDE4bDggOCIgLz4KICAgIDxwYXRoIGQ9Ik0yMiA0MmwxMC0yLTgtOC0yIDEweiIgLz4KICA8L2c+Cjwvc3ZnPgo=",
         "type": "data"
       },
       "id": "ai-draw",
       "name": "AI Draw",
       "platforms": {
         "windows": {
-          "downloadUrl": "https://github.com/noelle-silva/fast-window-plugins-download/releases/download/vai-draw-0.1.9/ai-draw-0.1.9-windows.zip",
-          "sha256": "94fa6ff3e7eb2fc0bd681520da0856aa0ed71bdcab027be24213ce0c3b752a15",
-          "sizeBytes": 6383527
+          "downloadUrl": "https://github.com/noelle-silva/fast-window-plugins-download/releases/download/vai-draw-0.2.0/ai-draw-0.2.0-windows.zip",
+          "sha256": "656e6c1c33896b64f0404fef505cf20edaa58eb3ba3d75637dcb818308b0dbc5",
+          "sizeBytes": 6819260
         }
       },
-      "version": "0.1.9"
+      "type": "desktop-app",
+      "version": "0.2.0"
     },
     {
       "commands": [
@@ -477,7 +477,7 @@
     }
   ],
   "catalogVersion": 2,
-  "generatedAt": "2026-12-14T19:03:41.3333932Z",
+  "generatedAt": "2026-12-14T19:51:45.586936Z",
   "host": {
     "id": "fast-window",
     "name": "Fast Window",
