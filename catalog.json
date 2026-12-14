@@ -388,13 +388,13 @@
       "name": "eucli-studio",
       "platforms": {
         "windows": {
-          "downloadUrl": "https://github.com/noelle-silva/fast-window-plugins-download/releases/download/veucli-studio-0.7.9/eucli-studio-0.7.9-windows.zip",
-          "sha256": "565b073812ba80f563b93aa8f3cc8a0324b43c8be4f1282bb990651a5542ea26",
-          "sizeBytes": 8524491
+          "downloadUrl": "https://github.com/noelle-silva/fast-window-plugins-download/releases/download/veucli-studio-0.7.10/eucli-studio-0.7.10-windows.zip",
+          "sha256": "514de10dbf67cace932dc36bbde6a15055ac08c7ddc2d6dcbdcc605789333217",
+          "sizeBytes": 8524365
         }
       },
       "type": "desktop-app",
-      "version": "0.7.9"
+      "version": "0.7.10"
     },
     {
       "commands": [],
@@ -477,7 +477,7 @@
     }
   ],
   "catalogVersion": 2,
-  "generatedAt": "2026-12-14T20:13:11.8731629Z",
+  "generatedAt": "2026-12-14T20:15:12.0595407Z",
   "host": {
     "id": "fast-window",
     "name": "Fast Window",
