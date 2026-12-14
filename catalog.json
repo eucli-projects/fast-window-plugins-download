@@ -1,80 +1,5 @@
 {
-  "catalogVersion": 2,
-  "generatedAt": "2026-12-14T17:05:45.970Z",
-  "host": {
-    "id": "fast-window",
-    "name": "Fast Window",
-    "version": "1.10.0",
-    "platforms": {
-      "windows": {
-        "installerType": "msi",
-        "downloadUrl": "https://github.com/noelle-silva/fast-window/releases/download/vhost-1.10.0/fast-window-1.10.0-windows-x64.msi",
-        "sha256": "24509a66c2e11bf7bb6da13c1c3c5ce63e85cf26ceec5953573223bfd487c022",
-        "sizeBytes": 3801088
-      }
-    }
-  },
   "apps": [
-    {
-      "commands": [
-        {
-          "id": "folders",
-          "title": "打开收藏夹"
-        }
-      ],
-      "description": "剪贴板历史 v5 canary 测试应用",
-      "icon": {
-        "dataUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJDbGlwYm9hcmQgSGlzdG9yeSI+CiAgPHJlY3QgeD0iNiIgeT0iNiIgd2lkdGg9IjUyIiBoZWlnaHQ9IjUyIiByeD0iMTQiIGZpbGw9IiNBOUQzRDkiIC8+CiAgPGcgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjRkZGRkZGIiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+CiAgICA8cGF0aCBkPSJNMjYgMThoMTIiIC8+CiAgICA8cGF0aCBkPSJNMjYgMTRoMTJ2NkgyNnoiIC8+CiAgICA8cGF0aCBkPSJNMjIgMjB2MzBoMjBWMjAiIC8+CiAgICA8cGF0aCBkPSJNMjYgMzBoMTIiIC8+CiAgICA8cGF0aCBkPSJNMjYgMzhoMTAiIC8+CiAgPC9nPgo8L3N2Zz4K",
-        "type": "data"
-      },
-      "id": "clipboard-history",
-      "name": "剪贴板历史",
-      "platforms": {
-        "windows": {
-          "downloadUrl": "https://github.com/noelle-silva/fast-window-plugins-download/releases/download/vclipboard-history-1.0.15/clipboard-history-1.0.15-windows.zip",
-          "sha256": "95b024d758278f0cd08cc272e41be35ac7ab46d96a93d72b21d93d992efc6108",
-          "sizeBytes": 3698318
-        }
-      },
-      "type": "desktop-app",
-      "version": "1.0.15"
-    },
-    {
-      "commands": [
-        {
-          "id": "open-settings",
-          "title": "打开收藏集设置"
-        },
-        {
-          "id": "add-folder",
-          "title": "添加收藏文件夹"
-        },
-        {
-          "id": "open-folders",
-          "title": "打开收藏集"
-        },
-        {
-          "id": "add-collection",
-          "title": "添加收藏"
-        }
-      ],
-      "description": "收藏集 v5 应用，支持收藏文件夹、网址、文件、分组与桌面视图",
-      "icon": {
-        "dataUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJGb2xkZXJzIj4KICA8cmVjdCB4PSI2IiB5PSI2IiB3aWR0aD0iNTIiIGhlaWdodD0iNTIiIHJ4PSIxNCIgZmlsbD0iI0Q5QzBBOSIgLz4KICA8ZyBmaWxsPSJub25lIiBzdHJva2U9IiNGRkZGRkYiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj4KICAgIDxwYXRoIGQ9Ik0xNiAyNGgxNGw0IDRoMTR2MjJIMTZ6IiAvPgogICAgPHBhdGggZD0iTTE2IDI0di00aDE0bDQgNCIgLz4KICA8L2c+Cjwvc3ZnPgo=",
-        "type": "data"
-      },
-      "id": "folders",
-      "name": "收藏集",
-      "platforms": {
-        "windows": {
-          "downloadUrl": "https://github.com/noelle-silva/fast-window-plugins-download/releases/download/vfolders-0.1.28/folders-0.1.28-windows.zip",
-          "sha256": "0ee59a5574bac96d59f64f98e8ac29dd0c3940343868468c4457ad72e73ee315",
-          "sizeBytes": 7546588
-        }
-      },
-      "type": "desktop-app",
-      "version": "0.1.28"
-    },
     {
       "commands": [
         {
@@ -232,6 +157,106 @@
       "version": "0.5.2"
     },
     {
+      "commands": [
+        {
+          "id": "open-search",
+          "title": "打开 Everything 搜索"
+        },
+        {
+          "id": "focus-query",
+          "title": "聚焦搜索框"
+        },
+        {
+          "id": "show-setup",
+          "title": "打开 Everything 设置"
+        }
+      ],
+      "description": "Fast Window v5 Everything 搜索应用",
+      "icon": {
+        "dataUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjggMTI4IiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IkV2ZXJ5dGhpbmciPgogIDxyZWN0IHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiByeD0iMzAiIGZpbGw9IiNmZmZmZmYiLz4KICA8Y2lyY2xlIGN4PSI1NyIgY3k9IjU2IiByPSIyNiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZjk3MzE2IiBzdHJva2Utd2lkdGg9IjEyIi8+CiAgPHBhdGggZD0ibTc4IDc3IDIzIDIzIiBmaWxsPSJub25lIiBzdHJva2U9IiNmOTczMTYiIHN0cm9rZS13aWR0aD0iMTMiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgo8L3N2Zz4K",
+        "type": "data"
+      },
+      "id": "everything",
+      "name": "Everything",
+      "platforms": {
+        "windows": {
+          "downloadUrl": "https://github.com/noelle-silva/fast-window-plugins-download/releases/download/veverything-0.1.10/everything-0.1.10-windows.zip",
+          "sha256": "f269a5b9d517f110c473c148dd8624c3002cc6e4d40782762cf006908c2f0ad7",
+          "sizeBytes": 7243567
+        }
+      },
+      "type": "desktop-app",
+      "version": "0.1.10"
+    },
+    {
+      "commands": [
+        {
+          "id": "new-note",
+          "title": "新建笔记"
+        },
+        {
+          "id": "open-hypercortex",
+          "title": "打开 HyperCortex"
+        },
+        {
+          "id": "quick-search",
+          "title": "搜索 HyperCortex"
+        },
+        {
+          "id": "open-settings",
+          "title": "打开设置"
+        },
+        {
+          "id": "open-assets",
+          "title": "打开附件库"
+        }
+      ],
+      "description": "HyperCortex v5 知识库、笔记与附件工作台",
+      "icon": {
+        "dataUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDY0IDY0Ij4KICA8cmVjdCB4PSI2IiB5PSI4IiB3aWR0aD0iNTIiIGhlaWdodD0iNDgiIHJ4PSIxMCIgZmlsbD0iIzExMTgyNyIvPgogIDxwYXRoIGQ9Ik0xOCAyMmgyOE0xOCAzMmgyMk0xOCA0MmgyNiIgc3Ryb2tlPSIjRTVFN0VCIiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgogIDxjaXJjbGUgY3g9IjQ4IiBjeT0iMTgiIHI9IjYiIGZpbGw9IiNGNTlFMEIiLz4KPC9zdmc+Cg==",
+        "type": "data"
+      },
+      "id": "hypercortex",
+      "name": "HyperCortex",
+      "platforms": {
+        "windows": {
+          "downloadUrl": "https://github.com/noelle-silva/fast-window-plugins-download/releases/download/vhypercortex-0.4.15/hypercortex-0.4.15-windows.zip",
+          "sha256": "3912b519eece473a093b4061dff591ecf49cb7f75f0fd085d83e55cf912dcd0a",
+          "sizeBytes": 41207513
+        }
+      },
+      "type": "desktop-app",
+      "version": "0.4.15"
+    },
+    {
+      "commands": [
+        {
+          "id": "open-settings",
+          "title": "打开 Quick Bar 设置"
+        },
+        {
+          "id": "show-health",
+          "title": "查看健康状态"
+        }
+      ],
+      "description": "划词助手 - 选中文字后弹出快捷操作浮动工具栏",
+      "icon": {
+        "dataUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjggMTI4IiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IlF1aWNrIEJhciI+CiAgPGRlZnM+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9ImJnIiB4MT0iMjAiIHkxPSIxNCIgeDI9IjEwOCIgeTI9IjExNiIgZ3JhZGllbnRVbml0cz0idXNlclNwYWNlT25Vc2UiPgogICAgICA8c3RvcCBzdG9wLWNvbG9yPSIjZjRmMGU2Ii8+CiAgICAgIDxzdG9wIG9mZnNldD0iMC41NiIgc3RvcC1jb2xvcj0iI2RjZTdkYyIvPgogICAgICA8c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiNhOWJkYWQiLz4KICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9ImNhcmQiIHgxPSIzMiIgeTE9IjM0IiB4Mj0iOTgiIHkyPSI5OCIgZ3JhZGllbnRVbml0cz0idXNlclNwYWNlT25Vc2UiPgogICAgICA8c3RvcCBzdG9wLWNvbG9yPSIjZmZmZGY3Ii8+CiAgICAgIDxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI2VlZjNlYSIvPgogICAgPC9saW5lYXJHcmFkaWVudD4KICAgIDxmaWx0ZXIgaWQ9InNoYWRvdyIgeD0iMTIiIHk9IjE0IiB3aWR0aD0iMTA0IiBoZWlnaHQ9IjEwNCIgY29sb3ItaW50ZXJwb2xhdGlvbi1maWx0ZXJzPSJzUkdCIiBmaWx0ZXJVbml0cz0idXNlclNwYWNlT25Vc2UiPgogICAgICA8ZmVEcm9wU2hhZG93IGR4PSIwIiBkeT0iNSIgc3RkRGV2aWF0aW9uPSI1IiBmbG9vZC1jb2xvcj0iIzRhNWQ0ZCIgZmxvb2Qtb3BhY2l0eT0iMC4xOCIvPgogICAgPC9maWx0ZXI+CiAgPC9kZWZzPgogIDxyZWN0IHg9IjEwIiB5PSIxMCIgd2lkdGg9IjEwOCIgaGVpZ2h0PSIxMDgiIHJ4PSIzMCIgZmlsbD0idXJsKCNiZykiLz4KICA8cGF0aCBkPSJNMzAgMzVoNjhjNi4xIDAgMTEgNC45IDExIDExdjQzYzAgNi4xLTQuOSAxMS0xMSAxMUgzMGMtNi4xIDAtMTEtNC45LTExLTExVjQ2YzAtNi4xIDQuOS0xMSAxMS0xMVoiIGZpbGw9InVybCgjY2FyZCkiIGZpbHRlcj0idXJsKCNzaGFkb3cpIi8+CiAgPHBhdGggZD0iTTM0IDU0aDM5TTM0IDY4aDYwTTM0IDgyaDMxIiBzdHJva2U9IiM1MzZiNTgiIHN0cm9rZS13aWR0aD0iNyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+CiAgPHBhdGggZD0iTTc4IDUyaDE4djE4SDc4eiIgZmlsbD0iI2Q4ZTZkNyIvPgogIDxwYXRoIGQ9Ik04MiA1NmgxME04MiA2NmgxMCIgc3Ryb2tlPSIjNmY4YjcyIiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgogIDxwYXRoIGQ9Ik04MyA5MWwxMCAxMCAxOC0yMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNmY4MjZiIiBzdHJva2Utd2lkdGg9IjgiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPgogIDxjaXJjbGUgY3g9Ijk4IiBjeT0iMzUiIHI9IjgiIGZpbGw9IiM3ZjlhODIiLz4KPC9zdmc+Cg==",
+        "type": "data"
+      },
+      "id": "quick-bar",
+      "name": "Quick Bar",
+      "platforms": {
+        "windows": {
+          "downloadUrl": "https://github.com/noelle-silva/fast-window-plugins-download/releases/download/vquick-bar-0.2.1/quick-bar-0.2.1-windows.zip",
+          "sha256": "7ca16f36882c46f55d37fd4223c0222aeb64101adcd5f409a2f9f2c86e27b35b",
+          "sizeBytes": 5463600
+        }
+      },
+      "type": "desktop-app",
+      "version": "0.2.1"
+    },
+    {
       "commands": [],
       "description": "eucli-AI agent 内核",
       "icon": {
@@ -372,106 +397,6 @@
       "version": "0.7.9"
     },
     {
-      "commands": [
-        {
-          "id": "open-search",
-          "title": "打开 Everything 搜索"
-        },
-        {
-          "id": "focus-query",
-          "title": "聚焦搜索框"
-        },
-        {
-          "id": "show-setup",
-          "title": "打开 Everything 设置"
-        }
-      ],
-      "description": "Fast Window v5 Everything 搜索应用",
-      "icon": {
-        "dataUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjggMTI4IiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IkV2ZXJ5dGhpbmciPgogIDxyZWN0IHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiByeD0iMzAiIGZpbGw9IiNmZmZmZmYiLz4KICA8Y2lyY2xlIGN4PSI1NyIgY3k9IjU2IiByPSIyNiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZjk3MzE2IiBzdHJva2Utd2lkdGg9IjEyIi8+CiAgPHBhdGggZD0ibTc4IDc3IDIzIDIzIiBmaWxsPSJub25lIiBzdHJva2U9IiNmOTczMTYiIHN0cm9rZS13aWR0aD0iMTMiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgo8L3N2Zz4K",
-        "type": "data"
-      },
-      "id": "everything",
-      "name": "Everything",
-      "platforms": {
-        "windows": {
-          "downloadUrl": "https://github.com/noelle-silva/fast-window-plugins-download/releases/download/veverything-0.1.10/everything-0.1.10-windows.zip",
-          "sha256": "f269a5b9d517f110c473c148dd8624c3002cc6e4d40782762cf006908c2f0ad7",
-          "sizeBytes": 7243567
-        }
-      },
-      "type": "desktop-app",
-      "version": "0.1.10"
-    },
-    {
-      "commands": [
-        {
-          "id": "new-note",
-          "title": "新建笔记"
-        },
-        {
-          "id": "open-hypercortex",
-          "title": "打开 HyperCortex"
-        },
-        {
-          "id": "quick-search",
-          "title": "搜索 HyperCortex"
-        },
-        {
-          "id": "open-settings",
-          "title": "打开设置"
-        },
-        {
-          "id": "open-assets",
-          "title": "打开附件库"
-        }
-      ],
-      "description": "HyperCortex v5 知识库、笔记与附件工作台",
-      "icon": {
-        "dataUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDY0IDY0Ij4KICA8cmVjdCB4PSI2IiB5PSI4IiB3aWR0aD0iNTIiIGhlaWdodD0iNDgiIHJ4PSIxMCIgZmlsbD0iIzExMTgyNyIvPgogIDxwYXRoIGQ9Ik0xOCAyMmgyOE0xOCAzMmgyMk0xOCA0MmgyNiIgc3Ryb2tlPSIjRTVFN0VCIiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgogIDxjaXJjbGUgY3g9IjQ4IiBjeT0iMTgiIHI9IjYiIGZpbGw9IiNGNTlFMEIiLz4KPC9zdmc+Cg==",
-        "type": "data"
-      },
-      "id": "hypercortex",
-      "name": "HyperCortex",
-      "platforms": {
-        "windows": {
-          "downloadUrl": "https://github.com/noelle-silva/fast-window-plugins-download/releases/download/vhypercortex-0.4.15/hypercortex-0.4.15-windows.zip",
-          "sha256": "3912b519eece473a093b4061dff591ecf49cb7f75f0fd085d83e55cf912dcd0a",
-          "sizeBytes": 41207513
-        }
-      },
-      "type": "desktop-app",
-      "version": "0.4.15"
-    },
-    {
-      "commands": [
-        {
-          "id": "open-settings",
-          "title": "打开 Quick Bar 设置"
-        },
-        {
-          "id": "show-health",
-          "title": "查看健康状态"
-        }
-      ],
-      "description": "划词助手 - 选中文字后弹出快捷操作浮动工具栏",
-      "icon": {
-        "dataUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjggMTI4IiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IlF1aWNrIEJhciI+CiAgPGRlZnM+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9ImJnIiB4MT0iMjAiIHkxPSIxNCIgeDI9IjEwOCIgeTI9IjExNiIgZ3JhZGllbnRVbml0cz0idXNlclNwYWNlT25Vc2UiPgogICAgICA8c3RvcCBzdG9wLWNvbG9yPSIjZjRmMGU2Ii8+CiAgICAgIDxzdG9wIG9mZnNldD0iMC41NiIgc3RvcC1jb2xvcj0iI2RjZTdkYyIvPgogICAgICA8c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiNhOWJkYWQiLz4KICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9ImNhcmQiIHgxPSIzMiIgeTE9IjM0IiB4Mj0iOTgiIHkyPSI5OCIgZ3JhZGllbnRVbml0cz0idXNlclNwYWNlT25Vc2UiPgogICAgICA8c3RvcCBzdG9wLWNvbG9yPSIjZmZmZGY3Ii8+CiAgICAgIDxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI2VlZjNlYSIvPgogICAgPC9saW5lYXJHcmFkaWVudD4KICAgIDxmaWx0ZXIgaWQ9InNoYWRvdyIgeD0iMTIiIHk9IjE0IiB3aWR0aD0iMTA0IiBoZWlnaHQ9IjEwNCIgY29sb3ItaW50ZXJwb2xhdGlvbi1maWx0ZXJzPSJzUkdCIiBmaWx0ZXJVbml0cz0idXNlclNwYWNlT25Vc2UiPgogICAgICA8ZmVEcm9wU2hhZG93IGR4PSIwIiBkeT0iNSIgc3RkRGV2aWF0aW9uPSI1IiBmbG9vZC1jb2xvcj0iIzRhNWQ0ZCIgZmxvb2Qtb3BhY2l0eT0iMC4xOCIvPgogICAgPC9maWx0ZXI+CiAgPC9kZWZzPgogIDxyZWN0IHg9IjEwIiB5PSIxMCIgd2lkdGg9IjEwOCIgaGVpZ2h0PSIxMDgiIHJ4PSIzMCIgZmlsbD0idXJsKCNiZykiLz4KICA8cGF0aCBkPSJNMzAgMzVoNjhjNi4xIDAgMTEgNC45IDExIDExdjQzYzAgNi4xLTQuOSAxMS0xMSAxMUgzMGMtNi4xIDAtMTEtNC45LTExLTExVjQ2YzAtNi4xIDQuOS0xMSAxMS0xMVoiIGZpbGw9InVybCgjY2FyZCkiIGZpbHRlcj0idXJsKCNzaGFkb3cpIi8+CiAgPHBhdGggZD0iTTM0IDU0aDM5TTM0IDY4aDYwTTM0IDgyaDMxIiBzdHJva2U9IiM1MzZiNTgiIHN0cm9rZS13aWR0aD0iNyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+CiAgPHBhdGggZD0iTTc4IDUyaDE4djE4SDc4eiIgZmlsbD0iI2Q4ZTZkNyIvPgogIDxwYXRoIGQ9Ik04MiA1NmgxME04MiA2NmgxMCIgc3Ryb2tlPSIjNmY4YjcyIiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgogIDxwYXRoIGQ9Ik04MyA5MWwxMCAxMCAxOC0yMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNmY4MjZiIiBzdHJva2Utd2lkdGg9IjgiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPgogIDxjaXJjbGUgY3g9Ijk4IiBjeT0iMzUiIHI9IjgiIGZpbGw9IiM3ZjlhODIiLz4KPC9zdmc+Cg==",
-        "type": "data"
-      },
-      "id": "quick-bar",
-      "name": "Quick Bar",
-      "platforms": {
-        "windows": {
-          "downloadUrl": "https://github.com/noelle-silva/fast-window-plugins-download/releases/download/vquick-bar-0.2.1/quick-bar-0.2.1-windows.zip",
-          "sha256": "7ca16f36882c46f55d37fd4223c0222aeb64101adcd5f409a2f9f2c86e27b35b",
-          "sizeBytes": 5463600
-        }
-      },
-      "type": "desktop-app",
-      "version": "0.2.1"
-    },
-    {
       "commands": [],
       "description": "Fast Window v5 独立 App：收藏桌面（网址收藏 + 桌面图标 + 收纳夹）+ 内嵌浏览栈（网页窗口 + 视频倍速）",
       "icon": {
@@ -482,15 +407,90 @@
       "name": "webview",
       "platforms": {
         "windows": {
-          "downloadUrl": "https://github.com/noelle-silva/fast-window-plugins-download/releases/download/vwebview-0.1.20/webview-0.1.20-windows.zip",
-          "sha256": "aaa4c8f2753b28d3d809b4e843a219067835f1a398aea6e25b65b34a6f6ea0f0",
-          "sizeBytes": 7543332
+          "downloadUrl": "https://github.com/noelle-silva/fast-window-plugins-download/releases/download/vwebview-0.1.21/webview-0.1.21-windows.zip",
+          "sha256": "2ed55418814f19bbec5af5ddeffe5bfe7b58770e8f4cdb0e775e29012e44e9ae",
+          "sizeBytes": 7565582
         }
       },
       "type": "desktop-app",
-      "version": "0.1.20"
+      "version": "0.1.21"
+    },
+    {
+      "commands": [
+        {
+          "id": "folders",
+          "title": "打开收藏夹"
+        }
+      ],
+      "description": "剪贴板历史 v5 canary 测试应用",
+      "icon": {
+        "dataUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJDbGlwYm9hcmQgSGlzdG9yeSI+CiAgPHJlY3QgeD0iNiIgeT0iNiIgd2lkdGg9IjUyIiBoZWlnaHQ9IjUyIiByeD0iMTQiIGZpbGw9IiNBOUQzRDkiIC8+CiAgPGcgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjRkZGRkZGIiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+CiAgICA8cGF0aCBkPSJNMjYgMThoMTIiIC8+CiAgICA8cGF0aCBkPSJNMjYgMTRoMTJ2NkgyNnoiIC8+CiAgICA8cGF0aCBkPSJNMjIgMjB2MzBoMjBWMjAiIC8+CiAgICA8cGF0aCBkPSJNMjYgMzBoMTIiIC8+CiAgICA8cGF0aCBkPSJNMjYgMzhoMTAiIC8+CiAgPC9nPgo8L3N2Zz4K",
+        "type": "data"
+      },
+      "id": "clipboard-history",
+      "name": "剪贴板历史",
+      "platforms": {
+        "windows": {
+          "downloadUrl": "https://github.com/noelle-silva/fast-window-plugins-download/releases/download/vclipboard-history-1.0.15/clipboard-history-1.0.15-windows.zip",
+          "sha256": "95b024d758278f0cd08cc272e41be35ac7ab46d96a93d72b21d93d992efc6108",
+          "sizeBytes": 3698318
+        }
+      },
+      "type": "desktop-app",
+      "version": "1.0.15"
+    },
+    {
+      "commands": [
+        {
+          "id": "open-settings",
+          "title": "打开收藏集设置"
+        },
+        {
+          "id": "add-folder",
+          "title": "添加收藏文件夹"
+        },
+        {
+          "id": "open-folders",
+          "title": "打开收藏集"
+        },
+        {
+          "id": "add-collection",
+          "title": "添加收藏"
+        }
+      ],
+      "description": "收藏集 v5 应用，支持收藏文件夹、网址、文件、分组与桌面视图",
+      "icon": {
+        "dataUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJGb2xkZXJzIj4KICA8cmVjdCB4PSI2IiB5PSI2IiB3aWR0aD0iNTIiIGhlaWdodD0iNTIiIHJ4PSIxNCIgZmlsbD0iI0Q5QzBBOSIgLz4KICA8ZyBmaWxsPSJub25lIiBzdHJva2U9IiNGRkZGRkYiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj4KICAgIDxwYXRoIGQ9Ik0xNiAyNGgxNGw0IDRoMTR2MjJIMTZ6IiAvPgogICAgPHBhdGggZD0iTTE2IDI0di00aDE0bDQgNCIgLz4KICA8L2c+Cjwvc3ZnPgo=",
+        "type": "data"
+      },
+      "id": "folders",
+      "name": "收藏集",
+      "platforms": {
+        "windows": {
+          "downloadUrl": "https://github.com/noelle-silva/fast-window-plugins-download/releases/download/vfolders-0.1.28/folders-0.1.28-windows.zip",
+          "sha256": "0ee59a5574bac96d59f64f98e8ac29dd0c3940343868468c4457ad72e73ee315",
+          "sizeBytes": 7546588
+        }
+      },
+      "type": "desktop-app",
+      "version": "0.1.28"
     }
   ],
+  "catalogVersion": 2,
+  "generatedAt": "2026-12-14T19:03:41.3333932Z",
+  "host": {
+    "id": "fast-window",
+    "name": "Fast Window",
+    "platforms": {
+      "windows": {
+        "downloadUrl": "https://github.com/noelle-silva/fast-window/releases/download/vhost-1.10.0/fast-window-1.10.0-windows-x64.msi",
+        "installerType": "msi",
+        "sha256": "24509a66c2e11bf7bb6da13c1c3c5ce63e85cf26ceec5953573223bfd487c022",
+        "sizeBytes": 3801088
+      }
+    },
+    "version": "1.10.0"
+  },
   "plugins": [
     {
       "description": "安全表达式计算：+ - * / ^，支持括号、历史记录、复制/粘贴",
