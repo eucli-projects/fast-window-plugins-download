@@ -148,13 +148,13 @@
       "name": "Compute Pilot",
       "platforms": {
         "windows": {
-          "downloadUrl": "https://github.com/noelle-silva/fast-window-plugins-download/releases/download/vcompute-pilot-desktop-0.4.0/compute-pilot-desktop-0.4.0-windows.zip",
-          "sha256": "8ab1e8f5c4ec96c8b20483af6b0d0ed29a4e7e701a2bf95f91b94c384d069ac6",
-          "sizeBytes": 6681352
+          "downloadUrl": "https://github.com/noelle-silva/fast-window-plugins-download/releases/download/vcompute-pilot-desktop-0.4.1/compute-pilot-desktop-0.4.1-windows.zip",
+          "sha256": "9b03ce4429fb827a8094d0980f84f8917615e1f510fac8da592e7c556a4a13bc",
+          "sizeBytes": 6681337
         }
       },
       "type": "desktop-app",
-      "version": "0.4.0"
+      "version": "0.4.1"
     },
     {
       "commands": [
@@ -477,7 +477,7 @@
     }
   ],
   "catalogVersion": 2,
-  "generatedAt": "2026-12-14T13:24:09.83976Z",
+  "generatedAt": "2026-12-14T13:37:20.9460072Z",
   "host": {
     "id": "fast-window",
     "name": "Fast Window",
