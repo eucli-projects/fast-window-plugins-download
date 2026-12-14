@@ -407,13 +407,13 @@
       "name": "webview",
       "platforms": {
         "windows": {
-          "downloadUrl": "https://github.com/noelle-silva/fast-window-plugins-download/releases/download/vwebview-0.1.19/webview-0.1.19-windows.zip",
-          "sha256": "e2e13cced82a829b6f226efd1849098f78234a442c60835f38aeebd5b0b15b57",
-          "sizeBytes": 7530117
+          "downloadUrl": "https://github.com/noelle-silva/fast-window-plugins-download/releases/download/vwebview-0.1.20/webview-0.1.20-windows.zip",
+          "sha256": "aaa4c8f2753b28d3d809b4e843a219067835f1a398aea6e25b65b34a6f6ea0f0",
+          "sizeBytes": 7543332
         }
       },
       "type": "desktop-app",
-      "version": "0.1.19"
+      "version": "0.1.20"
     },
     {
       "commands": [
@@ -477,7 +477,7 @@
     }
   ],
   "catalogVersion": 2,
-  "generatedAt": "2026-12-14T16:30:01.3032024Z",
+  "generatedAt": "2026-12-14T17:01:08.2549742Z",
   "host": {
     "id": "fast-window",
     "name": "Fast Window",
