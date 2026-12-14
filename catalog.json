@@ -131,6 +131,34 @@
     {
       "commands": [
         {
+          "id": "open-home",
+          "title": "打开 Compute Pilot 插件中心"
+        },
+        {
+          "id": "open-settings",
+          "title": "打开 Compute Pilot 服务器与设置"
+        }
+      ],
+      "description": "通用插件化远程算力编排客户端（托管 compute-pilotd 服务端与插件自托管 UI）",
+      "icon": {
+        "dataUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJDb21wdXRlIFBpbG90Ij4KICA8ZGVmcz4KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0iYmcwOCIgeDE9IjQiIHkxPSI0IiB4Mj0iNjAiIHkyPSI2MCIgZ3JhZGllbnRVbml0cz0idXNlclNwYWNlT25Vc2UiPgogICAgICA8c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMTgxODFCIi8+CiAgICAgIDxzdG9wIG9mZnNldD0iMTAwJSIgc3RvcC1jb2xvcj0iIzI3MjcyQSIvPgogICAgPC9saW5lYXJHcmFkaWVudD4KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0iYm9sdDA4IiB4MT0iMjgiIHkxPSIxOCIgeDI9IjQ2IiB5Mj0iNDYiIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIj4KICAgICAgPHN0b3Agb2Zmc2V0PSIwJSIgc3RvcC1jb2xvcj0iIzM4QkRGOCIvPgogICAgICA8c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiM2MzY2RjEiLz4KICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgPC9kZWZzPgogIDxyZWN0IHg9IjQiIHk9IjQiIHdpZHRoPSI1NiIgaGVpZ2h0PSI1NiIgcng9IjE2IiBmaWxsPSJ1cmwoI2JnMDgpIi8+CiAgPHBhdGggZD0iTTQwLjUgMjEuNUExNSAxNSAwIDEgMCA0MC41IDQyLjUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI0ZGRkZGRiIgc3Ryb2tlLXdpZHRoPSI1LjUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgogIDxwYXRoIGQ9Ik0zOSAyMGwtOC41IDEzaDcuMkwzNCA0NWwxMi0xNS41aC03LjJMMzkgMjB6IiBmaWxsPSJ1cmwoI2JvbHQwOCkiLz4KPC9zdmc+Cg==",
+        "type": "data"
+      },
+      "id": "compute-pilot-desktop",
+      "name": "Compute Pilot",
+      "platforms": {
+        "windows": {
+          "downloadUrl": "https://github.com/noelle-silva/fast-window-plugins-download/releases/download/vcompute-pilot-desktop-0.4.0/compute-pilot-desktop-0.4.0-windows.zip",
+          "sha256": "8ab1e8f5c4ec96c8b20483af6b0d0ed29a4e7e701a2bf95f91b94c384d069ac6",
+          "sizeBytes": 6681352
+        }
+      },
+      "type": "desktop-app",
+      "version": "0.4.0"
+    },
+    {
+      "commands": [
+        {
           "id": "open-search",
           "title": "打开 Everything 搜索"
         },
@@ -449,7 +477,7 @@
     }
   ],
   "catalogVersion": 2,
-  "generatedAt": "2026-12-14T09:59:36.1712697Z",
+  "generatedAt": "2026-12-14T13:24:09.83976Z",
   "host": {
     "id": "fast-window",
     "name": "Fast Window",
