@@ -20,13 +20,13 @@
       "name": "AI Draw",
       "platforms": {
         "windows": {
-          "downloadUrl": "https://github.com/noelle-silva/fast-window-plugins-download/releases/download/vai-draw-0.2.1/ai-draw-0.2.1-windows.zip",
-          "sha256": "53907bcc8a1682ebca76fa1bf8e5901550f958194e2363f2c5b56aad130a2e51",
-          "sizeBytes": 6818845
+          "downloadUrl": "https://github.com/noelle-silva/fast-window-plugins-download/releases/download/vai-draw-0.3.0/ai-draw-0.3.0-windows.zip",
+          "sha256": "284add45195009d94378bf967bced1b5681b5c54e460882a365fd4fa1fa52c59",
+          "sizeBytes": 6957241
         }
       },
       "type": "desktop-app",
-      "version": "0.2.1"
+      "version": "0.3.0"
     },
     {
       "commands": [
@@ -477,7 +477,7 @@
     }
   ],
   "catalogVersion": 2,
-  "generatedAt": "2026-12-15T05:42:44.0309277Z",
+  "generatedAt": "2026-12-15T09:45:12.1876705Z",
   "host": {
     "id": "fast-window",
     "name": "Fast Window",
