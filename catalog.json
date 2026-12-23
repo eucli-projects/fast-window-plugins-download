@@ -408,17 +408,17 @@
       "name": "收藏集",
       "platforms": {
         "windows": {
-          "downloadUrl": "https://github.com/noelle-silva/fast-window-plugins-download/releases/download/vfolders-0.1.29/folders-0.1.29-windows.zip",
-          "sha256": "bcdf849ebbf3a67ae5a05dc197cab87edb62e02d71f92732526a1c6e1ba3271e",
-          "sizeBytes": 7572576
+          "downloadUrl": "https://github.com/noelle-silva/fast-window-plugins-download/releases/download/vfolders-0.1.30/folders-0.1.30-windows.zip",
+          "sha256": "5d0afa5c3de02244eb4b6b903867427d3f8e3d6d62d581df25a7d81f6f8e7b1b",
+          "sizeBytes": 7600901
         }
       },
       "type": "desktop-app",
-      "version": "0.1.29"
+      "version": "0.1.30"
     }
   ],
   "catalogVersion": 2,
-  "generatedAt": "2026-12-23T11:24:18.391284Z",
+  "generatedAt": "2026-12-23T14:42:53.849569Z",
   "host": {
     "id": "fast-window",
     "name": "Fast Window",
