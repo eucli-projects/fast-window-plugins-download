@@ -231,13 +231,13 @@
       "name": "eucli-box",
       "platforms": {
         "windows": {
-          "downloadUrl": "https://github.com/noelle-silva/fast-window-plugins-download/releases/download/veucli-box-0.1.35/eucli-box_0.1.35_windows-x64.zip",
-          "sha256": "1660f0fc7ec52a6fb78da2a60671a13c557a3abc5c6af34d29da81d51c007714",
-          "sizeBytes": 9521935
+          "downloadUrl": "https://github.com/noelle-silva/fast-window-plugins-download/releases/download/veucli-box-0.1.36/eucli-box_0.1.36_windows-x64.zip",
+          "sha256": "69d07926d2cd838f2a9b7a9579098e4d04254d18252d0896db9976c6d0af37fc",
+          "sizeBytes": 9556683
         }
       },
       "type": "service-app",
-      "version": "0.1.35"
+      "version": "0.1.36"
     },
     {
       "commands": [],
@@ -422,7 +422,7 @@
     }
   ],
   "catalogVersion": 2,
-  "generatedAt": "2026-12-22T22:21:39.444284812Z",
+  "generatedAt": "2026-12-23T01:12:21.9271229Z",
   "host": {
     "id": "fast-window",
     "name": "Fast Window",
