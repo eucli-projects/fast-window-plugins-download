@@ -397,10 +397,6 @@
         {
           "id": "open-folders",
           "title": "打开收藏集"
-        },
-        {
-          "id": "add-collection",
-          "title": "添加收藏"
         }
       ],
       "description": "收藏集 v5 应用，支持收藏文件夹、网址、文件、分组与桌面视图",
@@ -412,17 +408,17 @@
       "name": "收藏集",
       "platforms": {
         "windows": {
-          "downloadUrl": "https://github.com/noelle-silva/fast-window-plugins-download/releases/download/vfolders-0.1.28/folders-0.1.28-windows.zip",
-          "sha256": "0ee59a5574bac96d59f64f98e8ac29dd0c3940343868468c4457ad72e73ee315",
-          "sizeBytes": 7546588
+          "downloadUrl": "https://github.com/noelle-silva/fast-window-plugins-download/releases/download/vfolders-0.1.29/folders-0.1.29-windows.zip",
+          "sha256": "bcdf849ebbf3a67ae5a05dc197cab87edb62e02d71f92732526a1c6e1ba3271e",
+          "sizeBytes": 7572576
         }
       },
       "type": "desktop-app",
-      "version": "0.1.28"
+      "version": "0.1.29"
     }
   ],
   "catalogVersion": 2,
-  "generatedAt": "2026-12-23T01:12:21.9271229Z",
+  "generatedAt": "2026-12-23T11:14:42.4853023Z",
   "host": {
     "id": "fast-window",
     "name": "Fast Window",
