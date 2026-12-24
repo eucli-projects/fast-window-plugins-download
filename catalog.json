@@ -223,6 +223,22 @@
       ]
     },
     {
+      "type": "desktop-app",
+      "id": "hypercortex",
+      "name": "HyperCortex",
+      "description": "HyperCortex v5 知识库、笔记与附件工作台",
+      "version": "0.4.16",
+      "icon": {
+        "type": "data",
+        "dataUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDY0IDY0Ij4KICA8cmVjdCB4PSI2IiB5PSI4IiB3aWR0aD0iNTIiIGhlaWdodD0iNDgiIHJ4PSIxMCIgZmlsbD0iIzExMTgyNyIvPgogIDxwYXRoIGQ9Ik0xOCAyMmgyOE0xOCAzMmgyMk0xOCA0MmgyNiIgc3Ryb2tlPSIjRTVFN0VCIiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgogIDxjaXJjbGUgY3g9IjQ4IiBjeT0iMTgiIHI9IjYiIGZpbGw9IiNGNTlFMEIiLz4KPC9zdmc+Cg=="
+      },
+      "platforms": {
+        "windows": {
+          "downloadUrl": "https://github.com/eucli-projects/hypercortex/releases/download/vhypercortex-0.4.16/hypercortex-0.4.16-windows.zip",
+          "sha256": "bdb12ce5e67f9eea8664087b68a4451441dbcd8e94bdb3c31dc71c76cf1adc51",
+          "sizeBytes": 42020379
+        }
+      },
       "commands": [
         {
           "id": "new-note",
@@ -245,22 +261,6 @@
           "title": "打开附件库"
         }
       ],
-      "description": "HyperCortex v5 知识库、笔记与附件工作台",
-      "icon": {
-        "dataUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDY0IDY0Ij4KICA8cmVjdCB4PSI2IiB5PSI4IiB3aWR0aD0iNTIiIGhlaWdodD0iNDgiIHJ4PSIxMCIgZmlsbD0iIzExMTgyNyIvPgogIDxwYXRoIGQ9Ik0xOCAyMmgyOE0xOCAzMmgyMk0xOCA0MmgyNiIgc3Ryb2tlPSIjRTVFN0VCIiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgogIDxjaXJjbGUgY3g9IjQ4IiBjeT0iMTgiIHI9IjYiIGZpbGw9IiNGNTlFMEIiLz4KPC9zdmc+Cg==",
-        "type": "data"
-      },
-      "id": "hypercortex",
-      "name": "HyperCortex",
-      "platforms": {
-        "windows": {
-          "downloadUrl": "https://github.com/eucli-projects/hypercortex/releases/download/vhypercortex-0.4.15/hypercortex-0.4.15-windows.zip",
-          "sha256": "3912b519eece473a093b4061dff591ecf49cb7f75f0fd085d83e55cf912dcd0a",
-          "sizeBytes": 41207513
-        }
-      },
-      "type": "desktop-app",
-      "version": "0.4.15",
       "versions": [
         {
           "platforms": {
@@ -273,6 +273,18 @@
           "tag": "vhypercortex-0.4.15",
           "updatedAt": "2026-12-23T14:45:38.268Z",
           "version": "0.4.15"
+        },
+        {
+          "version": "0.4.16",
+          "tag": "vhypercortex-0.4.16",
+          "updatedAt": "2026-12-24T08:53:33.884Z",
+          "platforms": {
+            "windows": {
+              "downloadUrl": "https://github.com/eucli-projects/hypercortex/releases/download/vhypercortex-0.4.16/hypercortex-0.4.16-windows.zip",
+              "sha256": "bdb12ce5e67f9eea8664087b68a4451441dbcd8e94bdb3c31dc71c76cf1adc51",
+              "sizeBytes": 42020379
+            }
+          }
         }
       ]
     },
@@ -721,7 +733,7 @@
     }
   ],
   "catalogVersion": 2,
-  "generatedAt": "2026-12-24T02:00:33.2410131Z",
+  "generatedAt": "2026-12-24T08:53:33.884Z",
   "host": {
     "id": "fast-window",
     "name": "Fast Window",
