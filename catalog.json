@@ -329,13 +329,13 @@
       "name": "eucli-box",
       "platforms": {
         "windows": {
-          "downloadUrl": "https://github.com/noelle-silva/eucli-box/releases/download/veucli-box-0.1.37/eucli-box_0.1.37_windows-x64.zip",
-          "sha256": "832417a07dc4a88b8c41fe6c805eb58933a306f5fee25a6de70fb06a12300373",
-          "sizeBytes": 9721614
+          "downloadUrl": "https://github.com/noelle-silva/eucli-box/releases/download/veucli-box-0.1.38/eucli-box_0.1.38_windows-x64.zip",
+          "sha256": "5909516441142b204038f0df24dd74b094b73d5c3005839e37d56a54db4ad907",
+          "sizeBytes": 9755102
         }
       },
       "type": "service-app",
-      "version": "0.1.37",
+      "version": "0.1.38",
       "versions": [
         {
           "platforms": {
@@ -367,6 +367,25 @@
           },
           "type": "service-app",
           "version": "0.1.37"
+        },
+        {
+          "commands": [],
+          "description": "eucli-AI agent 内核",
+          "icon": {
+            "dataUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJldWNsaS1ib3giPgogIDxyZWN0IHg9IjYiIHk9IjYiIHdpZHRoPSI1MiIgaGVpZ2h0PSI1MiIgcng9IjE0IiBmaWxsPSIjOUZDOUMwIiAvPgogIDxnIGZpbGw9Im5vbmUiIHN0cm9rZT0iI0ZGRkZGRiIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPgogICAgPHBhdGggZD0iTTE4IDI1bDE0LTcgMTQgNy0xNCA3LTE0LTd6IiAvPgogICAgPHBhdGggZD0iTTE4IDI1djE0bDE0IDdWMzIiIC8+CiAgICA8cGF0aCBkPSJNNDYgMjV2MTRsLTE0IDciIC8+CiAgPC9nPgogIDxjaXJjbGUgY3g9IjI1IiBjeT0iMzUiIHI9IjIuNSIgZmlsbD0iI0ZGRkZGRiIgLz4KPC9zdmc+Cg==",
+            "type": "data"
+          },
+          "id": "eucli-box",
+          "name": "eucli-box",
+          "platforms": {
+            "windows": {
+              "downloadUrl": "https://github.com/noelle-silva/eucli-box/releases/download/veucli-box-0.1.38/eucli-box_0.1.38_windows-x64.zip",
+              "sha256": "5909516441142b204038f0df24dd74b094b73d5c3005839e37d56a54db4ad907",
+              "sizeBytes": 9755102
+            }
+          },
+          "type": "service-app",
+          "version": "0.1.38"
         }
       ]
     },
@@ -647,7 +666,7 @@
     }
   ],
   "catalogVersion": 2,
-  "generatedAt": "2026-12-23T15:22:58.1816084Z",
+  "generatedAt": "2026-12-24T01:06:35.2594602Z",
   "host": {
     "id": "fast-window",
     "name": "Fast Window",
