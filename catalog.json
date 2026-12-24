@@ -331,23 +331,23 @@
       ]
     },
     {
-      "commands": [],
-      "description": "eucli-AI agent 内核",
-      "icon": {
-        "dataUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJldWNsaS1ib3giPgogIDxyZWN0IHg9IjYiIHk9IjYiIHdpZHRoPSI1MiIgaGVpZ2h0PSI1MiIgcng9IjE0IiBmaWxsPSIjOUZDOUMwIiAvPgogIDxnIGZpbGw9Im5vbmUiIHN0cm9rZT0iI0ZGRkZGRiIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPgogICAgPHBhdGggZD0iTTE4IDI1bDE0LTcgMTQgNy0xNCA3LTE0LTd6IiAvPgogICAgPHBhdGggZD0iTTE4IDI1djE0bDE0IDdWMzIiIC8+CiAgICA8cGF0aCBkPSJNNDYgMjV2MTRsLTE0IDciIC8+CiAgPC9nPgogIDxjaXJjbGUgY3g9IjI1IiBjeT0iMzUiIHI9IjIuNSIgZmlsbD0iI0ZGRkZGRiIgLz4KPC9zdmc+Cg==",
-        "type": "data"
-      },
+      "type": "service-app",
       "id": "eucli-box",
       "name": "eucli-box",
+      "description": "eucli-AI agent 内核",
+      "version": "0.1.40",
+      "icon": {
+        "type": "data",
+        "dataUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJldWNsaS1ib3giPgogIDxyZWN0IHg9IjYiIHk9IjYiIHdpZHRoPSI1MiIgaGVpZ2h0PSI1MiIgcng9IjE0IiBmaWxsPSIjOUZDOUMwIiAvPgogIDxnIGZpbGw9Im5vbmUiIHN0cm9rZT0iI0ZGRkZGRiIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPgogICAgPHBhdGggZD0iTTE4IDI1bDE0LTcgMTQgNy0xNCA3LTE0LTd6IiAvPgogICAgPHBhdGggZD0iTTE4IDI1djE0bDE0IDdWMzIiIC8+CiAgICA8cGF0aCBkPSJNNDYgMjV2MTRsLTE0IDciIC8+CiAgPC9nPgogIDxjaXJjbGUgY3g9IjI1IiBjeT0iMzUiIHI9IjIuNSIgZmlsbD0iI0ZGRkZGRiIgLz4KPC9zdmc+Cg=="
+      },
       "platforms": {
         "windows": {
-          "downloadUrl": "https://github.com/eucli-projects/eucli-box/releases/download/veucli-box-0.1.39/eucli-box_0.1.39_windows-x64.zip",
-          "sha256": "4cc2d5341c5024417305b3fdf85dc5a7bfd4c014ff6326cc2c466742439b7f9c",
-          "sizeBytes": 9831853
+          "downloadUrl": "https://github.com/eucli-projects/eucli-box/releases/download/veucli-box-0.1.40/eucli-box_0.1.40_windows-x64.zip",
+          "sha256": "1c6eb14e000187a600096c7eab03095c8660b11b88e8db1c1680c3ad3c9a16ff",
+          "sizeBytes": 9231016
         }
       },
-      "type": "service-app",
-      "version": "0.1.39",
+      "commands": [],
       "versions": [
         {
           "platforms": {
@@ -417,6 +417,18 @@
           },
           "type": "service-app",
           "version": "0.1.39"
+        },
+        {
+          "version": "0.1.40",
+          "tag": "veucli-box-0.1.40",
+          "updatedAt": "2026-12-24T09:25:44.542Z",
+          "platforms": {
+            "windows": {
+              "downloadUrl": "https://github.com/eucli-projects/eucli-box/releases/download/veucli-box-0.1.40/eucli-box_0.1.40_windows-x64.zip",
+              "sha256": "1c6eb14e000187a600096c7eab03095c8660b11b88e8db1c1680c3ad3c9a16ff",
+              "sizeBytes": 9231016
+            }
+          }
         }
       ]
     },
@@ -733,7 +745,7 @@
     }
   ],
   "catalogVersion": 2,
-  "generatedAt": "2026-12-24T08:53:33.884Z",
+  "generatedAt": "2026-12-24T09:25:44.542Z",
   "host": {
     "id": "fast-window",
     "name": "Fast Window",
