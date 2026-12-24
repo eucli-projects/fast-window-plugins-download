@@ -525,13 +525,13 @@
       "name": "eucli-studio",
       "platforms": {
         "windows": {
-          "downloadUrl": "https://github.com/noelle-silva/eucli-studio/releases/download/veucli-studio-0.7.11/eucli-studio-0.7.11-windows.zip",
-          "sha256": "369e2aa47f0d7c26e5670a493c9f489ff9ff201b92f5e2c5090486a86cab019c",
-          "sizeBytes": 8534420
+          "downloadUrl": "https://github.com/noelle-silva/eucli-studio/releases/download/veucli-studio-0.7.12/eucli-studio-0.7.12-windows.zip",
+          "sha256": "0bee3418cdb3d5fa7e44e3a448352c1f841fd462d464ddfeeb217b3d8a07f651",
+          "sizeBytes": 8537335
         }
       },
       "type": "desktop-app",
-      "version": "0.7.11",
+      "version": "0.7.12",
       "versions": [
         {
           "platforms": {
@@ -544,6 +544,42 @@
           "tag": "veucli-studio-0.7.11",
           "updatedAt": "2026-12-23T14:45:38.268Z",
           "version": "0.7.11"
+        },
+        {
+          "commands": [
+            {
+              "id": "new-chat",
+              "title": "新建对话"
+            },
+            {
+              "id": "open-studio",
+              "title": "打开 eucli-studio"
+            },
+            {
+              "id": "provider-settings",
+              "title": "模型提供商设置"
+            },
+            {
+              "id": "open-settings",
+              "title": "打开设置"
+            }
+          ],
+          "description": "多供应商与角色系统的 v5 eucli-studio 应用",
+          "icon": {
+            "dataUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJldWNsaS1zdHVkaW8iPgogIDxyZWN0IHg9IjYiIHk9IjYiIHdpZHRoPSI1MiIgaGVpZ2h0PSI1MiIgcng9IjE0IiBmaWxsPSIjQTlCRkRFIiAvPgogIDxwYXRoIGQ9Ik0zMSAxNkwzNSAyOUw0OCAzM0wzNSAzN0wzMSA1MEwyNyAzN0wxNCAzM0wyNyAyOVoiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLXdpZHRoPSIzLjUiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIC8+CiAgPHBhdGggZD0iTTQ3IDExTDQ4LjUgMTUuNUw1MyAxN0w0OC41IDE4LjVMNDcgMjNMNDUuNSAxOC41TDQxIDE3TDQ1LjUgMTUuNVoiIGZpbGw9IiNmZmYiIC8+Cjwvc3ZnPgo=",
+            "type": "data"
+          },
+          "id": "eucli-studio",
+          "name": "eucli-studio",
+          "platforms": {
+            "windows": {
+              "downloadUrl": "https://github.com/noelle-silva/eucli-studio/releases/download/veucli-studio-0.7.12/eucli-studio-0.7.12-windows.zip",
+              "sha256": "0bee3418cdb3d5fa7e44e3a448352c1f841fd462d464ddfeeb217b3d8a07f651",
+              "sizeBytes": 8537335
+            }
+          },
+          "type": "desktop-app",
+          "version": "0.7.12"
         }
       ]
     },
@@ -666,7 +702,7 @@
     }
   ],
   "catalogVersion": 2,
-  "generatedAt": "2026-12-24T01:06:35.2594602Z",
+  "generatedAt": "2026-12-24T01:07:42.8349628Z",
   "host": {
     "id": "fast-window",
     "name": "Fast Window",
