@@ -223,22 +223,6 @@
       ]
     },
     {
-      "type": "desktop-app",
-      "id": "hypercortex",
-      "name": "HyperCortex",
-      "description": "HyperCortex v5 知识库、笔记与附件工作台",
-      "version": "0.4.18",
-      "icon": {
-        "type": "data",
-        "dataUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDY0IDY0Ij4KICA8cmVjdCB4PSI2IiB5PSI4IiB3aWR0aD0iNTIiIGhlaWdodD0iNDgiIHJ4PSIxMCIgZmlsbD0iIzExMTgyNyIvPgogIDxwYXRoIGQ9Ik0xOCAyMmgyOE0xOCAzMmgyMk0xOCA0MmgyNiIgc3Ryb2tlPSIjRTVFN0VCIiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgogIDxjaXJjbGUgY3g9IjQ4IiBjeT0iMTgiIHI9IjYiIGZpbGw9IiNGNTlFMEIiLz4KPC9zdmc+Cg=="
-      },
-      "platforms": {
-        "windows": {
-          "downloadUrl": "https://github.com/eucli-projects/hypercortex/releases/download/vhypercortex-0.4.18/hypercortex-0.4.18-windows.zip",
-          "sha256": "4060ebd266b301d6b99fae99fe95031049392039dd7ef934fc4f61dad05f3379",
-          "sizeBytes": 42019865
-        }
-      },
       "commands": [
         {
           "id": "new-note",
@@ -261,6 +245,22 @@
           "title": "打开附件库"
         }
       ],
+      "description": "HyperCortex v5 知识库、笔记与附件工作台",
+      "icon": {
+        "dataUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDY0IDY0Ij4KICA8cmVjdCB4PSI2IiB5PSI4IiB3aWR0aD0iNTIiIGhlaWdodD0iNDgiIHJ4PSIxMCIgZmlsbD0iIzExMTgyNyIvPgogIDxwYXRoIGQ9Ik0xOCAyMmgyOE0xOCAzMmgyMk0xOCA0MmgyNiIgc3Ryb2tlPSIjRTVFN0VCIiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgogIDxjaXJjbGUgY3g9IjQ4IiBjeT0iMTgiIHI9IjYiIGZpbGw9IiNGNTlFMEIiLz4KPC9zdmc+Cg==",
+        "type": "data"
+      },
+      "id": "hypercortex",
+      "name": "HyperCortex",
+      "platforms": {
+        "windows": {
+          "downloadUrl": "https://github.com/eucli-projects/hypercortex/releases/download/vhypercortex-0.4.18/hypercortex-0.4.18-windows.zip",
+          "sha256": "4060ebd266b301d6b99fae99fe95031049392039dd7ef934fc4f61dad05f3379",
+          "sizeBytes": 42019865
+        }
+      },
+      "type": "desktop-app",
+      "version": "0.4.18",
       "versions": [
         {
           "platforms": {
@@ -275,40 +275,40 @@
           "version": "0.4.15"
         },
         {
-          "version": "0.4.16",
-          "tag": "vhypercortex-0.4.16",
-          "updatedAt": "2026-12-24T08:53:33.884Z",
           "platforms": {
             "windows": {
               "downloadUrl": "https://github.com/eucli-projects/hypercortex/releases/download/vhypercortex-0.4.16/hypercortex-0.4.16-windows.zip",
               "sha256": "bdb12ce5e67f9eea8664087b68a4451441dbcd8e94bdb3c31dc71c76cf1adc51",
               "sizeBytes": 42020379
             }
-          }
+          },
+          "tag": "vhypercortex-0.4.16",
+          "updatedAt": "2026-12-24T08:53:33.884Z",
+          "version": "0.4.16"
         },
         {
-          "version": "0.4.17",
-          "tag": "vhypercortex-0.4.17",
-          "updatedAt": "2026-12-25T10:38:17.371Z",
           "platforms": {
             "windows": {
               "downloadUrl": "https://github.com/eucli-projects/hypercortex/releases/download/vhypercortex-0.4.17/hypercortex-0.4.17-windows.zip",
               "sha256": "0d6fe4d7519542aeabedccc67323840a1894815d66a88c6eba95e6753afd14b0",
               "sizeBytes": 42017753
             }
-          }
+          },
+          "tag": "vhypercortex-0.4.17",
+          "updatedAt": "2026-12-25T10:38:17.371Z",
+          "version": "0.4.17"
         },
         {
-          "version": "0.4.18",
-          "tag": "vhypercortex-0.4.18",
-          "updatedAt": "2026-12-25T19:42:12.068Z",
           "platforms": {
             "windows": {
               "downloadUrl": "https://github.com/eucli-projects/hypercortex/releases/download/vhypercortex-0.4.18/hypercortex-0.4.18-windows.zip",
               "sha256": "4060ebd266b301d6b99fae99fe95031049392039dd7ef934fc4f61dad05f3379",
               "sizeBytes": 42019865
             }
-          }
+          },
+          "tag": "vhypercortex-0.4.18",
+          "updatedAt": "2026-12-25T19:42:12.068Z",
+          "version": "0.4.18"
         }
       ]
     },
@@ -355,15 +355,14 @@
       ]
     },
     {
-      "type": "service-app",
+      "commands": [],
+      "description": "eucli-AI agent 内核",
+      "icon": {
+        "dataUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJldWNsaS1ib3giPgogIDxyZWN0IHg9IjYiIHk9IjYiIHdpZHRoPSI1MiIgaGVpZ2h0PSI1MiIgcng9IjE0IiBmaWxsPSIjOUZDOUMwIiAvPgogIDxnIGZpbGw9Im5vbmUiIHN0cm9rZT0iI0ZGRkZGRiIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPgogICAgPHBhdGggZD0iTTE4IDI1bDE0LTcgMTQgNy0xNCA3LTE0LTd6IiAvPgogICAgPHBhdGggZD0iTTE4IDI1djE0bDE0IDdWMzIiIC8+CiAgICA8cGF0aCBkPSJNNDYgMjV2MTRsLTE0IDciIC8+CiAgPC9nPgogIDxjaXJjbGUgY3g9IjI1IiBjeT0iMzUiIHI9IjIuNSIgZmlsbD0iI0ZGRkZGRiIgLz4KPC9zdmc+Cg==",
+        "type": "data"
+      },
       "id": "eucli-box",
       "name": "eucli-box",
-      "description": "eucli-AI agent 内核",
-      "version": "0.1.42",
-      "icon": {
-        "type": "data",
-        "dataUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJldWNsaS1ib3giPgogIDxyZWN0IHg9IjYiIHk9IjYiIHdpZHRoPSI1MiIgaGVpZ2h0PSI1MiIgcng9IjE0IiBmaWxsPSIjOUZDOUMwIiAvPgogIDxnIGZpbGw9Im5vbmUiIHN0cm9rZT0iI0ZGRkZGRiIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPgogICAgPHBhdGggZD0iTTE4IDI1bDE0LTcgMTQgNy0xNCA3LTE0LTd6IiAvPgogICAgPHBhdGggZD0iTTE4IDI1djE0bDE0IDdWMzIiIC8+CiAgICA8cGF0aCBkPSJNNDYgMjV2MTRsLTE0IDciIC8+CiAgPC9nPgogIDxjaXJjbGUgY3g9IjI1IiBjeT0iMzUiIHI9IjIuNSIgZmlsbD0iI0ZGRkZGRiIgLz4KPC9zdmc+Cg=="
-      },
       "platforms": {
         "windows": {
           "downloadUrl": "https://github.com/eucli-projects/eucli-box/releases/download/veucli-box-0.1.42/eucli-box_0.1.42_windows-x64.zip",
@@ -371,7 +370,8 @@
           "sizeBytes": 9470844
         }
       },
-      "commands": [],
+      "type": "service-app",
+      "version": "0.1.42",
       "versions": [
         {
           "platforms": {
@@ -443,93 +443,44 @@
           "version": "0.1.39"
         },
         {
-          "version": "0.1.40",
-          "tag": "veucli-box-0.1.40",
-          "updatedAt": "2026-12-24T09:25:44.542Z",
           "platforms": {
             "windows": {
               "downloadUrl": "https://github.com/eucli-projects/eucli-box/releases/download/veucli-box-0.1.40/eucli-box_0.1.40_windows-x64.zip",
               "sha256": "1c6eb14e000187a600096c7eab03095c8660b11b88e8db1c1680c3ad3c9a16ff",
               "sizeBytes": 9231016
             }
-          }
+          },
+          "tag": "veucli-box-0.1.40",
+          "updatedAt": "2026-12-24T09:25:44.542Z",
+          "version": "0.1.40"
         },
         {
-          "version": "0.1.41",
-          "tag": "veucli-box-0.1.41",
-          "updatedAt": "2026-12-24T11:08:18.678Z",
           "platforms": {
             "windows": {
               "downloadUrl": "https://github.com/eucli-projects/eucli-box/releases/download/veucli-box-0.1.41/eucli-box_0.1.41_windows-x64.zip",
               "sha256": "c328a015287a217e06999f3b8f9f6b79458526abd46a8d82c1d3378aa5cb87c8",
               "sizeBytes": 9443270
             }
-          }
+          },
+          "tag": "veucli-box-0.1.41",
+          "updatedAt": "2026-12-24T11:08:18.678Z",
+          "version": "0.1.41"
         },
         {
-          "version": "0.1.42",
-          "tag": "veucli-box-0.1.42",
-          "updatedAt": "2026-12-24T12:15:23.211Z",
           "platforms": {
             "windows": {
               "downloadUrl": "https://github.com/eucli-projects/eucli-box/releases/download/veucli-box-0.1.42/eucli-box_0.1.42_windows-x64.zip",
               "sha256": "8397f5f5ac25bfc128a3dfe84ceecfe17173a42b15746d9d93f9c7296e840b58",
               "sizeBytes": 9470844
             }
-          }
-        }
-      ]
-    },
-    {
-      "commands": [],
-      "description": "多分支并行开发体系的服务器：开分支与退役、分配实例身份与端口、PR 看板、只读 Git 视图",
-      "icon": {
-        "dataUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0Ij4KICA8cmVjdCB3aWR0aD0iNjQiIGhlaWdodD0iNjQiIHJ4PSIxNCIgZmlsbD0iIzBmNzY2ZSIvPgogIDxnIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmZmZmZiIgc3Ryb2tlLXdpZHRoPSIzLjUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+CiAgICA8cGF0aCBkPSJNMTggMTR2MzYiLz4KICAgIDxwYXRoIGQ9Ik0xOCAyMmMwIDggMTIgNiAxMiAxNnYxMiIvPgogICAgPHBhdGggZD0iTTE4IDMwYzAgNiAyMiA0IDIyIDEydjgiLz4KICA8L2c+CiAgPGcgZmlsbD0iI2ZmZmZmZiI+CiAgICA8Y2lyY2xlIGN4PSIxOCIgY3k9IjE0IiByPSI0Ii8+CiAgICA8Y2lyY2xlIGN4PSIxOCIgY3k9IjUwIiByPSI0Ii8+CiAgPC9nPgogIDxnIGZpbGw9IiNmYmJmMjQiPgogICAgPGNpcmNsZSBjeD0iMzAiIGN5PSI1MCIgcj0iMy41Ii8+CiAgICA8Y2lyY2xlIGN4PSI0MCIgY3k9IjUwIiByPSIzLjUiLz4KICA8L2c+Cjwvc3ZnPgo=",
-        "type": "data"
-      },
-      "id": "eucli-code-factory",
-      "name": "eucli-code-factory",
-      "platforms": {
-        "windows": {
-          "downloadUrl": "https://github.com/eucli-projects/eucli-code-factory/releases/download/veucli-code-factory-0.5.1/eucli-code-factory-0.5.1-windows.zip",
-          "sha256": "b0e7f7f60561efeeb19eef4e9730e93c45bcda2db6ccab0ad44f4849992c22a9",
-          "sizeBytes": 5499684
-        }
-      },
-      "type": "service-app",
-      "version": "0.5.1",
-      "versions": [
-        {
-          "platforms": {
-            "windows": {
-              "downloadUrl": "https://github.com/eucli-projects/eucli-code-factory/releases/download/veucli-code-factory-0.5.1/eucli-code-factory-0.5.1-windows.zip",
-              "sha256": "b0e7f7f60561efeeb19eef4e9730e93c45bcda2db6ccab0ad44f4849992c22a9",
-              "sizeBytes": 5499684
-            }
           },
-          "tag": "veucli-code-factory-0.5.1",
-          "updatedAt": "2026-12-23T14:45:38.268Z",
-          "version": "0.5.1"
+          "tag": "veucli-box-0.1.42",
+          "updatedAt": "2026-12-24T12:15:23.211Z",
+          "version": "0.1.42"
         }
       ]
     },
     {
-      "type": "desktop-app",
-      "id": "eucli-code-factory-console",
-      "name": "eucli-code-factory-console",
-      "description": "多分支仓库登记与只读 Git 查看桌面客户端（内置 eucli-cfd 服务器与只读 Git 视图引擎，并支持切换外部服务器）",
-      "version": "0.6.0",
-      "icon": {
-        "type": "data",
-        "dataUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJldWNsaS1jb2RlLWZhY3RvcnktY29uc29sZSI+CiAgPHJlY3QgeD0iMCIgeT0iMCIgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTQiIGZpbGw9IiMxZjVmNGYiLz4KICA8ZyBmaWxsPSJub25lIiBzdHJva2U9IiNmZmZmZmYiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgc3Ryb2tlLXdpZHRoPSIzIj4KICAgIDxwYXRoIGQ9Ik0xNyA0NFYyNmw3IDcgNy03djE4Ii8+CiAgICA8cGF0aCBkPSJNNDEgMjZ2MThsNy01Ii8+CiAgPC9nPgogIDxnIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmZmZmZiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2Utd2lkdGg9IjMiPgogICAgPGNpcmNsZSBjeD0iNDUiIGN5PSIyMCIgcj0iNC41Ii8+CiAgICA8cGF0aCBkPSJNNDUgMTIuNXYzTTQ1IDI0LjV2M00zNy41IDIwaDNNNDkuNSAyMGgzTTM5LjcgMTQuN2wyLjEgMi4xTTQ4LjIgMjMuMmwyLjEgMi4xTTUwLjMgMTQuN2wtMi4xIDIuMU00MS44IDIzLjJsLTIuMSAyLjEiLz4KICA8L2c+Cjwvc3ZnPgo="
-      },
-      "platforms": {
-        "windows": {
-          "downloadUrl": "https://github.com/eucli-projects/eucli-code-factory/releases/download/veucli-code-factory-console-0.6.0/eucli-code-factory-console-0.6.0-windows.zip",
-          "sha256": "e8f9a7dc9cf91d474c4c3e3f1cdb153c8ff37033de09aa39cd7d39229ff3618b",
-          "sizeBytes": 13719646
-        }
-      },
       "commands": [
         {
           "id": "open-console",
@@ -540,6 +491,22 @@
           "title": "设置服务器连接"
         }
       ],
+      "description": "多分支仓库登记与只读 Git 查看桌面客户端（内置 eucli-cfd 服务器与只读 Git 视图引擎，并支持切换外部服务器）",
+      "icon": {
+        "dataUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJldWNsaS1jb2RlLWZhY3RvcnktY29uc29sZSI+CiAgPHJlY3QgeD0iMCIgeT0iMCIgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTQiIGZpbGw9IiMxZjVmNGYiLz4KICA8ZyBmaWxsPSJub25lIiBzdHJva2U9IiNmZmZmZmYiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgc3Ryb2tlLXdpZHRoPSIzIj4KICAgIDxwYXRoIGQ9Ik0xNyA0NFYyNmw3IDcgNy03djE4Ii8+CiAgICA8cGF0aCBkPSJNNDEgMjZ2MThsNy01Ii8+CiAgPC9nPgogIDxnIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmZmZmZiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2Utd2lkdGg9IjMiPgogICAgPGNpcmNsZSBjeD0iNDUiIGN5PSIyMCIgcj0iNC41Ii8+CiAgICA8cGF0aCBkPSJNNDUgMTIuNXYzTTQ1IDI0LjV2M00zNy41IDIwaDNNNDkuNSAyMGgzTTM5LjcgMTQuN2wyLjEgMi4xTTQ4LjIgMjMuMmwyLjEgMi4xTTUwLjMgMTQuN2wtMi4xIDIuMU00MS44IDIzLjJsLTIuMSAyLjEiLz4KICA8L2c+Cjwvc3ZnPgo=",
+        "type": "data"
+      },
+      "id": "eucli-code-factory-console",
+      "name": "eucli-code-factory-console",
+      "platforms": {
+        "windows": {
+          "downloadUrl": "https://github.com/eucli-projects/eucli-code-factory/releases/download/veucli-code-factory-console-0.6.0/eucli-code-factory-console-0.6.0-windows.zip",
+          "sha256": "e8f9a7dc9cf91d474c4c3e3f1cdb153c8ff37033de09aa39cd7d39229ff3618b",
+          "sizeBytes": 13719646
+        }
+      },
+      "type": "desktop-app",
+      "version": "0.6.0",
       "versions": [
         {
           "platforms": {
@@ -554,16 +521,16 @@
           "version": "0.5.1"
         },
         {
-          "version": "0.6.0",
-          "tag": "veucli-code-factory-console-0.6.0",
-          "updatedAt": "2026-12-26T12:58:26.922Z",
           "platforms": {
             "windows": {
               "downloadUrl": "https://github.com/eucli-projects/eucli-code-factory/releases/download/veucli-code-factory-console-0.6.0/eucli-code-factory-console-0.6.0-windows.zip",
               "sha256": "e8f9a7dc9cf91d474c4c3e3f1cdb153c8ff37033de09aa39cd7d39229ff3618b",
               "sizeBytes": 13719646
             }
-          }
+          },
+          "tag": "veucli-code-factory-console-0.6.0",
+          "updatedAt": "2026-12-26T12:58:26.922Z",
+          "version": "0.6.0"
         }
       ]
     },
@@ -601,22 +568,6 @@
       ]
     },
     {
-      "type": "desktop-app",
-      "id": "eucli-studio",
-      "name": "eucli-studio",
-      "description": "多供应商与角色系统的 v5 eucli-studio 应用",
-      "version": "0.7.15",
-      "icon": {
-        "type": "data",
-        "dataUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJldWNsaS1zdHVkaW8iPgogIDxyZWN0IHg9IjYiIHk9IjYiIHdpZHRoPSI1MiIgaGVpZ2h0PSI1MiIgcng9IjE0IiBmaWxsPSIjQTlCRkRFIiAvPgogIDxwYXRoIGQ9Ik0zMSAxNkwzNSAyOUw0OCAzM0wzNSAzN0wzMSA1MEwyNyAzN0wxNCAzM0wyNyAyOVoiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLXdpZHRoPSIzLjUiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIC8+CiAgPHBhdGggZD0iTTQ3IDExTDQ4LjUgMTUuNUw1MyAxN0w0OC41IDE4LjVMNDcgMjNMNDUuNSAxOC41TDQxIDE3TDQ1LjUgMTUuNVoiIGZpbGw9IiNmZmYiIC8+Cjwvc3ZnPgo="
-      },
-      "platforms": {
-        "windows": {
-          "downloadUrl": "https://github.com/eucli-projects/eucli-studio/releases/download/veucli-studio-0.7.15/eucli-studio-0.7.15-windows.zip",
-          "sha256": "ad94adf3d04e903c9cd13fd2870708d7291dc9d3e39d5b369ee06de38099f71d",
-          "sizeBytes": 8746610
-        }
-      },
       "commands": [
         {
           "id": "new-chat",
@@ -635,6 +586,22 @@
           "title": "打开设置"
         }
       ],
+      "description": "多供应商与角色系统的 v5 eucli-studio 应用",
+      "icon": {
+        "dataUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJldWNsaS1zdHVkaW8iPgogIDxyZWN0IHg9IjYiIHk9IjYiIHdpZHRoPSI1MiIgaGVpZ2h0PSI1MiIgcng9IjE0IiBmaWxsPSIjQTlCRkRFIiAvPgogIDxwYXRoIGQ9Ik0zMSAxNkwzNSAyOUw0OCAzM0wzNSAzN0wzMSA1MEwyNyAzN0wxNCAzM0wyNyAyOVoiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLXdpZHRoPSIzLjUiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIC8+CiAgPHBhdGggZD0iTTQ3IDExTDQ4LjUgMTUuNUw1MyAxN0w0OC41IDE4LjVMNDcgMjNMNDUuNSAxOC41TDQxIDE3TDQ1LjUgMTUuNVoiIGZpbGw9IiNmZmYiIC8+Cjwvc3ZnPgo=",
+        "type": "data"
+      },
+      "id": "eucli-studio",
+      "name": "eucli-studio",
+      "platforms": {
+        "windows": {
+          "downloadUrl": "https://github.com/eucli-projects/eucli-studio/releases/download/veucli-studio-0.7.15/eucli-studio-0.7.15-windows.zip",
+          "sha256": "ad94adf3d04e903c9cd13fd2870708d7291dc9d3e39d5b369ee06de38099f71d",
+          "sizeBytes": 8746610
+        }
+      },
+      "type": "desktop-app",
+      "version": "0.7.15",
       "versions": [
         {
           "platforms": {
@@ -685,40 +652,40 @@
           "version": "0.7.12"
         },
         {
-          "version": "0.7.13",
-          "tag": "veucli-studio-0.7.13",
-          "updatedAt": "2026-12-24T09:26:40.093Z",
           "platforms": {
             "windows": {
               "downloadUrl": "https://github.com/eucli-projects/eucli-studio/releases/download/veucli-studio-0.7.13/eucli-studio-0.7.13-windows.zip",
               "sha256": "969977072650db65d89ee1524f5f45efb3d6277fdde5ec723a9f3b6cce634cff",
               "sizeBytes": 8732224
             }
-          }
+          },
+          "tag": "veucli-studio-0.7.13",
+          "updatedAt": "2026-12-24T09:26:40.093Z",
+          "version": "0.7.13"
         },
         {
-          "version": "0.7.14",
-          "tag": "veucli-studio-0.7.14",
-          "updatedAt": "2026-12-24T11:11:45.692Z",
           "platforms": {
             "windows": {
               "downloadUrl": "https://github.com/eucli-projects/eucli-studio/releases/download/veucli-studio-0.7.14/eucli-studio-0.7.14-windows.zip",
               "sha256": "3f523b81ac99732e0749c892555f1faf4e4d119464c415a35b92bb5289c8123b",
               "sizeBytes": 8742153
             }
-          }
+          },
+          "tag": "veucli-studio-0.7.14",
+          "updatedAt": "2026-12-24T11:11:45.692Z",
+          "version": "0.7.14"
         },
         {
-          "version": "0.7.15",
-          "tag": "veucli-studio-0.7.15",
-          "updatedAt": "2026-12-24T12:19:27.902Z",
           "platforms": {
             "windows": {
               "downloadUrl": "https://github.com/eucli-projects/eucli-studio/releases/download/veucli-studio-0.7.15/eucli-studio-0.7.15-windows.zip",
               "sha256": "ad94adf3d04e903c9cd13fd2870708d7291dc9d3e39d5b369ee06de38099f71d",
               "sizeBytes": 8746610
             }
-          }
+          },
+          "tag": "veucli-studio-0.7.15",
+          "updatedAt": "2026-12-24T12:19:27.902Z",
+          "version": "0.7.15"
         }
       ]
     },
