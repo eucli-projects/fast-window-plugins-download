@@ -514,6 +514,22 @@
       ]
     },
     {
+      "type": "desktop-app",
+      "id": "eucli-code-factory-console",
+      "name": "eucli-code-factory-console",
+      "description": "多分支仓库登记与只读 Git 查看桌面客户端（内置 eucli-cfd 服务器与只读 Git 视图引擎，并支持切换外部服务器）",
+      "version": "0.6.0",
+      "icon": {
+        "type": "data",
+        "dataUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJldWNsaS1jb2RlLWZhY3RvcnktY29uc29sZSI+CiAgPHJlY3QgeD0iMCIgeT0iMCIgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTQiIGZpbGw9IiMxZjVmNGYiLz4KICA8ZyBmaWxsPSJub25lIiBzdHJva2U9IiNmZmZmZmYiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgc3Ryb2tlLXdpZHRoPSIzIj4KICAgIDxwYXRoIGQ9Ik0xNyA0NFYyNmw3IDcgNy03djE4Ii8+CiAgICA8cGF0aCBkPSJNNDEgMjZ2MThsNy01Ii8+CiAgPC9nPgogIDxnIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmZmZmZiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2Utd2lkdGg9IjMiPgogICAgPGNpcmNsZSBjeD0iNDUiIGN5PSIyMCIgcj0iNC41Ii8+CiAgICA8cGF0aCBkPSJNNDUgMTIuNXYzTTQ1IDI0LjV2M00zNy41IDIwaDNNNDkuNSAyMGgzTTM5LjcgMTQuN2wyLjEgMi4xTTQ4LjIgMjMuMmwyLjEgMi4xTTUwLjMgMTQuN2wtMi4xIDIuMU00MS44IDIzLjJsLTIuMSAyLjEiLz4KICA8L2c+Cjwvc3ZnPgo="
+      },
+      "platforms": {
+        "windows": {
+          "downloadUrl": "https://github.com/eucli-projects/eucli-code-factory/releases/download/veucli-code-factory-console-0.6.0/eucli-code-factory-console-0.6.0-windows.zip",
+          "sha256": "e8f9a7dc9cf91d474c4c3e3f1cdb153c8ff37033de09aa39cd7d39229ff3618b",
+          "sizeBytes": 13719646
+        }
+      },
       "commands": [
         {
           "id": "open-console",
@@ -524,22 +540,6 @@
           "title": "设置服务器连接"
         }
       ],
-      "description": "eucli-cfd 的可视化客户端：观测与操作开发空间、分支、端口、PR 看板与 Git 视图",
-      "icon": {
-        "dataUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJldWNsaS1jb2RlLWZhY3RvcnktY29uc29sZSI+CiAgPHJlY3QgeD0iMCIgeT0iMCIgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTQiIGZpbGw9IiMxZjVmNGYiLz4KICA8ZyBmaWxsPSJub25lIiBzdHJva2U9IiNmZmZmZmYiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgc3Ryb2tlLXdpZHRoPSIzIj4KICAgIDxwYXRoIGQ9Ik0xNyA0NFYyNmw3IDcgNy03djE4Ii8+CiAgICA8cGF0aCBkPSJNNDEgMjZ2MThsNy01Ii8+CiAgPC9nPgogIDxnIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmZmZmZiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2Utd2lkdGg9IjMiPgogICAgPGNpcmNsZSBjeD0iNDUiIGN5PSIyMCIgcj0iNC41Ii8+CiAgICA8cGF0aCBkPSJNNDUgMTIuNXYzTTQ1IDI0LjV2M00zNy41IDIwaDNNNDkuNSAyMGgzTTM5LjcgMTQuN2wyLjEgMi4xTTQ4LjIgMjMuMmwyLjEgMi4xTTUwLjMgMTQuN2wtMi4xIDIuMU00MS44IDIzLjJsLTIuMSAyLjEiLz4KICA8L2c+Cjwvc3ZnPgo=",
-        "type": "data"
-      },
-      "id": "eucli-code-factory-console",
-      "name": "eucli-code-factory-console",
-      "platforms": {
-        "windows": {
-          "downloadUrl": "https://github.com/eucli-projects/eucli-code-factory/releases/download/veucli-code-factory-console-0.5.1/eucli-code-factory-console-0.5.1-windows.zip",
-          "sha256": "d4c884da4ab07e1baadbaf8b45b4156ef22174cc9982ff46447f5cc3a3ba68b0",
-          "sizeBytes": 8494690
-        }
-      },
-      "type": "desktop-app",
-      "version": "0.5.1",
       "versions": [
         {
           "platforms": {
@@ -552,6 +552,18 @@
           "tag": "veucli-code-factory-console-0.5.1",
           "updatedAt": "2026-12-23T14:45:38.268Z",
           "version": "0.5.1"
+        },
+        {
+          "version": "0.6.0",
+          "tag": "veucli-code-factory-console-0.6.0",
+          "updatedAt": "2026-12-26T12:58:26.922Z",
+          "platforms": {
+            "windows": {
+              "downloadUrl": "https://github.com/eucli-projects/eucli-code-factory/releases/download/veucli-code-factory-console-0.6.0/eucli-code-factory-console-0.6.0-windows.zip",
+              "sha256": "e8f9a7dc9cf91d474c4c3e3f1cdb153c8ff37033de09aa39cd7d39229ff3618b",
+              "sizeBytes": 13719646
+            }
+          }
         }
       ]
     },
@@ -829,7 +841,7 @@
     }
   ],
   "catalogVersion": 2,
-  "generatedAt": "2026-12-25T19:42:12.068Z",
+  "generatedAt": "2026-12-26T12:58:26.922Z",
   "host": {
     "id": "fast-window",
     "name": "Fast Window",
