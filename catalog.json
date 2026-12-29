@@ -695,16 +695,16 @@
       "id": "eucli-studio",
       "name": "eucli-studio",
       "description": "多供应商与角色系统的 v5 eucli-studio 应用",
-      "version": "0.7.16",
+      "version": "0.7.17",
       "icon": {
         "type": "data",
         "dataUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJldWNsaS1zdHVkaW8iPgogIDxyZWN0IHg9IjYiIHk9IjYiIHdpZHRoPSI1MiIgaGVpZ2h0PSI1MiIgcng9IjE0IiBmaWxsPSIjQTlCRkRFIiAvPgogIDxwYXRoIGQ9Ik0zMSAxNkwzNSAyOUw0OCAzM0wzNSAzN0wzMSA1MEwyNyAzN0wxNCAzM0wyNyAyOVoiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLXdpZHRoPSIzLjUiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIC8+CiAgPHBhdGggZD0iTTQ3IDExTDQ4LjUgMTUuNUw1MyAxN0w0OC41IDE4LjVMNDcgMjNMNDUuNSAxOC41TDQxIDE3TDQ1LjUgMTUuNVoiIGZpbGw9IiNmZmYiIC8+Cjwvc3ZnPgo="
       },
       "platforms": {
         "windows": {
-          "downloadUrl": "https://github.com/eucli-projects/eucli-studio/releases/download/veucli-studio-0.7.16/eucli-studio-0.7.16-windows.zip",
-          "sha256": "28e106fb16616caa9ba03ef409e221c3d2bef7044fae4f67e1f9e7448d940993",
-          "sizeBytes": 8313531
+          "downloadUrl": "https://github.com/eucli-projects/eucli-studio/releases/download/veucli-studio-0.7.17/eucli-studio-0.7.17-windows.zip",
+          "sha256": "950f11d0f7d14626f4d4bbf125204bfd578a57722728f704fb9c003af1dc50f8",
+          "sizeBytes": 8314417
         }
       },
       "commands": [
@@ -819,6 +819,18 @@
               "downloadUrl": "https://github.com/eucli-projects/eucli-studio/releases/download/veucli-studio-0.7.16/eucli-studio-0.7.16-windows.zip",
               "sha256": "28e106fb16616caa9ba03ef409e221c3d2bef7044fae4f67e1f9e7448d940993",
               "sizeBytes": 8313531
+            }
+          }
+        },
+        {
+          "version": "0.7.17",
+          "tag": "veucli-studio-0.7.17",
+          "updatedAt": "2026-12-29T12:18:17.450Z",
+          "platforms": {
+            "windows": {
+              "downloadUrl": "https://github.com/eucli-projects/eucli-studio/releases/download/veucli-studio-0.7.17/eucli-studio-0.7.17-windows.zip",
+              "sha256": "950f11d0f7d14626f4d4bbf125204bfd578a57722728f704fb9c003af1dc50f8",
+              "sizeBytes": 8314417
             }
           }
         }
@@ -943,7 +955,7 @@
     }
   ],
   "catalogVersion": 2,
-  "generatedAt": "2026-12-29T12:06:06.802Z",
+  "generatedAt": "2026-12-29T12:18:17.450Z",
   "host": {
     "id": "fast-window",
     "name": "Fast Window",
