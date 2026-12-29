@@ -635,16 +635,16 @@
       "id": "eucli-code-factory-console",
       "name": "eucli-repodesk",
       "description": "多分支仓库登记与只读 Git 查看桌面客户端（内置 eucli-rdd 服务器与只读 Git 视图引擎，并支持切换外部服务器）",
-      "version": "0.9.0",
+      "version": "0.9.1",
       "icon": {
         "type": "data",
         "dataUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJldWNsaS1yZXBvZGVzayI+CiAgPHJlY3QgeD0iMCIgeT0iMCIgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTQiIGZpbGw9IiMxZjVmNGYiLz4KICA8ZyBmaWxsPSJub25lIiBzdHJva2U9IiNmZmZmZmYiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgc3Ryb2tlLXdpZHRoPSIzIj4KICAgIDxwYXRoIGQ9Ik0xNyA0NFYyNmw3IDcgNy03djE4Ii8+CiAgICA8cGF0aCBkPSJNNDEgMjZ2MThsNy01Ii8+CiAgPC9nPgogIDxnIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmZmZmZiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2Utd2lkdGg9IjMiPgogICAgPGNpcmNsZSBjeD0iNDUiIGN5PSIyMCIgcj0iNC41Ii8+CiAgICA8cGF0aCBkPSJNNDUgMTIuNXYzTTQ1IDI0LjV2M00zNy41IDIwaDNNNDkuNSAyMGgzTTM5LjcgMTQuN2wyLjEgMi4xTTQ4LjIgMjMuMmwyLjEgMi4xTTUwLjMgMTQuN2wtMi4xIDIuMU00MS44IDIzLjJsLTIuMSAyLjEiLz4KICA8L2c+Cjwvc3ZnPgo="
       },
       "platforms": {
         "windows": {
-          "downloadUrl": "https://github.com/eucli-projects/eucli-repodesk/releases/download/veucli-code-factory-console-0.9.0/eucli-code-factory-console-0.9.0-windows.zip",
-          "sha256": "08f4dbaf20866b1361aa66feef394ac7e97c84af4e8d9270f3e566df038004c0",
-          "sizeBytes": 13799728
+          "downloadUrl": "https://github.com/eucli-projects/eucli-repodesk/releases/download/veucli-code-factory-console-0.9.1/eucli-code-factory-console-0.9.1-windows.zip",
+          "sha256": "d6c53c31da152eed211d464e7965de80444444e52ef6a529eeefa875b169c490",
+          "sizeBytes": 13814338
         }
       },
       "commands": [
@@ -715,6 +715,18 @@
               "downloadUrl": "https://github.com/eucli-projects/eucli-repodesk/releases/download/veucli-code-factory-console-0.9.0/eucli-code-factory-console-0.9.0-windows.zip",
               "sha256": "08f4dbaf20866b1361aa66feef394ac7e97c84af4e8d9270f3e566df038004c0",
               "sizeBytes": 13799728
+            }
+          }
+        },
+        {
+          "version": "0.9.1",
+          "tag": "veucli-code-factory-console-0.9.1",
+          "updatedAt": "2026-12-29T14:38:48.497Z",
+          "platforms": {
+            "windows": {
+              "downloadUrl": "https://github.com/eucli-projects/eucli-repodesk/releases/download/veucli-code-factory-console-0.9.1/eucli-code-factory-console-0.9.1-windows.zip",
+              "sha256": "d6c53c31da152eed211d464e7965de80444444e52ef6a529eeefa875b169c490",
+              "sizeBytes": 13814338
             }
           }
         }
@@ -997,7 +1009,7 @@
     }
   ],
   "catalogVersion": 2,
-  "generatedAt": "2026-12-29T14:21:38.927Z",
+  "generatedAt": "2026-12-29T14:38:48.497Z",
   "host": {
     "id": "fast-window",
     "name": "Fast Window",
