@@ -650,48 +650,6 @@
     },
     {
       "type": "desktop-app",
-      "id": "eucli-repodesk",
-      "name": "eucli-repodesk",
-      "description": "多分支仓库登记与只读 Git 查看桌面客户端（内置 eucli-rdd 服务器与只读 Git 视图引擎，并支持切换外部服务器）",
-      "version": "0.8.0",
-      "icon": {
-        "type": "data",
-        "dataUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJldWNsaS1yZXBvZGVzayI+CiAgPHJlY3QgeD0iMCIgeT0iMCIgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTQiIGZpbGw9IiMxZjVmNGYiLz4KICA8ZyBmaWxsPSJub25lIiBzdHJva2U9IiNmZmZmZmYiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgc3Ryb2tlLXdpZHRoPSIzIj4KICAgIDxwYXRoIGQ9Ik0xNyA0NFYyNmw3IDcgNy03djE4Ii8+CiAgICA8cGF0aCBkPSJNNDEgMjZ2MThsNy01Ii8+CiAgPC9nPgogIDxnIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmZmZmZiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2Utd2lkdGg9IjMiPgogICAgPGNpcmNsZSBjeD0iNDUiIGN5PSIyMCIgcj0iNC41Ii8+CiAgICA8cGF0aCBkPSJNNDUgMTIuNXYzTTQ1IDI0LjV2M00zNy41IDIwaDNNNDkuNSAyMGgzTTM5LjcgMTQuN2wyLjEgMi4xTTQ4LjIgMjMuMmwyLjEgMi4xTTUwLjMgMTQuN2wtMi4xIDIuMU00MS44IDIzLjJsLTIuMSAyLjEiLz4KICA8L2c+Cjwvc3ZnPgo="
-      },
-      "platforms": {
-        "windows": {
-          "downloadUrl": "https://github.com/eucli-projects/eucli-repodesk/releases/download/veucli-repodesk-0.8.0/eucli-repodesk-0.8.0-windows.zip",
-          "sha256": "67b520136c3d5f567e6e2622c8dc7e0406b50555a3f9d559a9a26bb567e42624",
-          "sizeBytes": 13796479
-        }
-      },
-      "commands": [
-        {
-          "id": "open-console",
-          "title": "打开 eucli-repodesk"
-        },
-        {
-          "id": "open-connection",
-          "title": "设置服务器连接"
-        }
-      ],
-      "versions": [
-        {
-          "version": "0.8.0",
-          "tag": "veucli-repodesk-0.8.0",
-          "updatedAt": "2026-12-29T12:05:41.925Z",
-          "platforms": {
-            "windows": {
-              "downloadUrl": "https://github.com/eucli-projects/eucli-repodesk/releases/download/veucli-repodesk-0.8.0/eucli-repodesk-0.8.0-windows.zip",
-              "sha256": "67b520136c3d5f567e6e2622c8dc7e0406b50555a3f9d559a9a26bb567e42624",
-              "sizeBytes": 13796479
-            }
-          }
-        }
-      ]
-    },
-    {
-      "type": "desktop-app",
       "id": "eucli-studio",
       "name": "eucli-studio",
       "description": "多供应商与角色系统的 v5 eucli-studio 应用",
