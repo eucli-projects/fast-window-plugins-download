@@ -855,16 +855,16 @@
       "id": "eucli-studio",
       "name": "eucli-studio",
       "description": "多供应商与角色系统的 v5 eucli-studio 应用",
-      "version": "0.7.19",
+      "version": "0.7.20",
       "icon": {
         "type": "data",
         "dataUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJldWNsaS1zdHVkaW8iPgogIDxyZWN0IHg9IjYiIHk9IjYiIHdpZHRoPSI1MiIgaGVpZ2h0PSI1MiIgcng9IjE0IiBmaWxsPSIjQTlCRkRFIiAvPgogIDxwYXRoIGQ9Ik0zMSAxNkwzNSAyOUw0OCAzM0wzNSAzN0wzMSA1MEwyNyAzN0wxNCAzM0wyNyAyOVoiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLXdpZHRoPSIzLjUiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIC8+CiAgPHBhdGggZD0iTTQ3IDExTDQ4LjUgMTUuNUw1MyAxN0w0OC41IDE4LjVMNDcgMjNMNDUuNSAxOC41TDQxIDE3TDQ1LjUgMTUuNVoiIGZpbGw9IiNmZmYiIC8+Cjwvc3ZnPgo="
       },
       "platforms": {
         "windows": {
-          "downloadUrl": "https://github.com/eucli-projects/eucli-studio/releases/download/veucli-studio-0.7.19/eucli-studio-0.7.19-windows.zip",
-          "sha256": "0777aad8c75782ff1507ded736f77da5a0f1b65d7d6e8d491efd66c873813549",
-          "sizeBytes": 8315262
+          "downloadUrl": "https://github.com/eucli-projects/eucli-studio/releases/download/veucli-studio-0.7.20/eucli-studio-0.7.20-windows.zip",
+          "sha256": "3d779e5027bebcad2db498f3e2b0243f344871cfc3cbd5f1b09d7d30bd7dc707",
+          "sizeBytes": 8314326
         }
       },
       "commands": [
@@ -1017,6 +1017,18 @@
               "sizeBytes": 8315262
             }
           }
+        },
+        {
+          "version": "0.7.20",
+          "tag": "veucli-studio-0.7.20",
+          "updatedAt": "2026-12-29T16:35:48.490Z",
+          "platforms": {
+            "windows": {
+              "downloadUrl": "https://github.com/eucli-projects/eucli-studio/releases/download/veucli-studio-0.7.20/eucli-studio-0.7.20-windows.zip",
+              "sha256": "3d779e5027bebcad2db498f3e2b0243f344871cfc3cbd5f1b09d7d30bd7dc707",
+              "sizeBytes": 8314326
+            }
+          }
         }
       ]
     },
@@ -1139,7 +1151,7 @@
     }
   ],
   "catalogVersion": 2,
-  "generatedAt": "2026-12-29T16:15:26.117Z",
+  "generatedAt": "2026-12-29T16:35:48.490Z",
   "host": {
     "id": "fast-window",
     "name": "Fast Window",
