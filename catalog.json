@@ -625,6 +625,22 @@
       ]
     },
     {
+      "type": "desktop-app",
+      "id": "eucli-studio",
+      "name": "eucli-studio",
+      "description": "多供应商与角色系统的 v5 eucli-studio 应用",
+      "version": "0.7.16",
+      "icon": {
+        "type": "data",
+        "dataUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJldWNsaS1zdHVkaW8iPgogIDxyZWN0IHg9IjYiIHk9IjYiIHdpZHRoPSI1MiIgaGVpZ2h0PSI1MiIgcng9IjE0IiBmaWxsPSIjQTlCRkRFIiAvPgogIDxwYXRoIGQ9Ik0zMSAxNkwzNSAyOUw0OCAzM0wzNSAzN0wzMSA1MEwyNyAzN0wxNCAzM0wyNyAyOVoiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLXdpZHRoPSIzLjUiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIC8+CiAgPHBhdGggZD0iTTQ3IDExTDQ4LjUgMTUuNUw1MyAxN0w0OC41IDE4LjVMNDcgMjNMNDUuNSAxOC41TDQxIDE3TDQ1LjUgMTUuNVoiIGZpbGw9IiNmZmYiIC8+Cjwvc3ZnPgo="
+      },
+      "platforms": {
+        "windows": {
+          "downloadUrl": "https://github.com/eucli-projects/eucli-studio/releases/download/veucli-studio-0.7.16/eucli-studio-0.7.16-windows.zip",
+          "sha256": "28e106fb16616caa9ba03ef409e221c3d2bef7044fae4f67e1f9e7448d940993",
+          "sizeBytes": 8313531
+        }
+      },
       "commands": [
         {
           "id": "new-chat",
@@ -643,22 +659,6 @@
           "title": "打开设置"
         }
       ],
-      "description": "多供应商与角色系统的 v5 eucli-studio 应用",
-      "icon": {
-        "dataUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJldWNsaS1zdHVkaW8iPgogIDxyZWN0IHg9IjYiIHk9IjYiIHdpZHRoPSI1MiIgaGVpZ2h0PSI1MiIgcng9IjE0IiBmaWxsPSIjQTlCRkRFIiAvPgogIDxwYXRoIGQ9Ik0zMSAxNkwzNSAyOUw0OCAzM0wzNSAzN0wzMSA1MEwyNyAzN0wxNCAzM0wyNyAyOVoiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLXdpZHRoPSIzLjUiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIC8+CiAgPHBhdGggZD0iTTQ3IDExTDQ4LjUgMTUuNUw1MyAxN0w0OC41IDE4LjVMNDcgMjNMNDUuNSAxOC41TDQxIDE3TDQ1LjUgMTUuNVoiIGZpbGw9IiNmZmYiIC8+Cjwvc3ZnPgo=",
-        "type": "data"
-      },
-      "id": "eucli-studio",
-      "name": "eucli-studio",
-      "platforms": {
-        "windows": {
-          "downloadUrl": "https://github.com/eucli-projects/eucli-studio/releases/download/veucli-studio-0.7.15/eucli-studio-0.7.15-windows.zip",
-          "sha256": "ad94adf3d04e903c9cd13fd2870708d7291dc9d3e39d5b369ee06de38099f71d",
-          "sizeBytes": 8746610
-        }
-      },
-      "type": "desktop-app",
-      "version": "0.7.15",
       "versions": [
         {
           "platforms": {
@@ -743,6 +743,18 @@
           "tag": "veucli-studio-0.7.15",
           "updatedAt": "2026-12-24T12:19:27.902Z",
           "version": "0.7.15"
+        },
+        {
+          "version": "0.7.16",
+          "tag": "veucli-studio-0.7.16",
+          "updatedAt": "2026-12-29T07:04:14.380Z",
+          "platforms": {
+            "windows": {
+              "downloadUrl": "https://github.com/eucli-projects/eucli-studio/releases/download/veucli-studio-0.7.16/eucli-studio-0.7.16-windows.zip",
+              "sha256": "28e106fb16616caa9ba03ef409e221c3d2bef7044fae4f67e1f9e7448d940993",
+              "sizeBytes": 8313531
+            }
+          }
         }
       ]
     },
@@ -865,7 +877,7 @@
     }
   ],
   "catalogVersion": 2,
-  "generatedAt": "2026-12-27T21:45:05.362Z",
+  "generatedAt": "2026-12-29T07:04:14.380Z",
   "host": {
     "id": "fast-window",
     "name": "Fast Window",
