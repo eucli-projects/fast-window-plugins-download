@@ -453,16 +453,16 @@
       "id": "eucli-agent-scheduler",
       "name": "eucli-agent-scheduler",
       "description": "插件驱动的中央多 Agent 调度服务端",
-      "version": "0.3.0",
+      "version": "0.3.1",
       "icon": {
         "type": "data",
         "dataUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJldWNsaS1hZ2VudC1zY2hlZHVsZXIiPgogIDxyZWN0IHg9IjYiIHk9IjYiIHdpZHRoPSI1MiIgaGVpZ2h0PSI1MiIgcng9IjE0IiBmaWxsPSIjN0M5QUM3IiAvPgogIDxnIGZpbGw9Im5vbmUiIHN0cm9rZT0iI0ZGRkZGRiIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPgogICAgPHBhdGggZD0iTTMyIDI3di03IiAvPgogICAgPHBhdGggZD0iTTI3LjUgMzQuNUwyMSAzOSIgLz4KICAgIDxwYXRoIGQ9Ik0zNi41IDM0LjVMNDMgMzkiIC8+CiAgICA8Y2lyY2xlIGN4PSIzMiIgY3k9IjMyIiByPSI1LjUiIC8+CiAgICA8Y2lyY2xlIGN4PSIzMiIgY3k9IjE2LjUiIHI9IjMuNSIgLz4KICAgIDxjaXJjbGUgY3g9IjE4IiBjeT0iNDEuNSIgcj0iMy41IiAvPgogICAgPGNpcmNsZSBjeD0iNDYiIGN5PSI0MS41IiByPSIzLjUiIC8+CiAgPC9nPgo8L3N2Zz4K"
       },
       "platforms": {
         "windows": {
-          "downloadUrl": "https://github.com/eucli-projects/eucli-agent-scheduler/releases/download/veucli-agent-scheduler-0.3.0/eucli-agent-scheduler_0.3.0_windows-x64.zip",
-          "sha256": "1dc012ded72053550d39200213edbe7b0872dbab547f7029f94d886c8d5c5cdb",
-          "sizeBytes": 4550413
+          "downloadUrl": "https://github.com/eucli-projects/eucli-agent-scheduler/releases/download/veucli-agent-scheduler-0.3.1/eucli-agent-scheduler_0.3.1_windows-x64.zip",
+          "sha256": "ed5a49489305ed4381c57dc77121ef925aebbe9a238f37b4597af0a7f989a57a",
+          "sizeBytes": 4562585
         }
       },
       "commands": [],
@@ -500,6 +500,18 @@
               "downloadUrl": "https://github.com/eucli-projects/eucli-agent-scheduler/releases/download/veucli-agent-scheduler-0.3.0/eucli-agent-scheduler_0.3.0_windows-x64.zip",
               "sha256": "1dc012ded72053550d39200213edbe7b0872dbab547f7029f94d886c8d5c5cdb",
               "sizeBytes": 4550413
+            }
+          }
+        },
+        {
+          "version": "0.3.1",
+          "tag": "veucli-agent-scheduler-0.3.1",
+          "updatedAt": "2026-12-29T17:12:47.085Z",
+          "platforms": {
+            "windows": {
+              "downloadUrl": "https://github.com/eucli-projects/eucli-agent-scheduler/releases/download/veucli-agent-scheduler-0.3.1/eucli-agent-scheduler_0.3.1_windows-x64.zip",
+              "sha256": "ed5a49489305ed4381c57dc77121ef925aebbe9a238f37b4597af0a7f989a57a",
+              "sizeBytes": 4562585
             }
           }
         }
@@ -1163,7 +1175,7 @@
     }
   ],
   "catalogVersion": 2,
-  "generatedAt": "2026-12-29T16:41:37.647Z",
+  "generatedAt": "2026-12-29T17:12:47.085Z",
   "host": {
     "id": "fast-window",
     "name": "Fast Window",
