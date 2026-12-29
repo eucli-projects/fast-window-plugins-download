@@ -534,16 +534,16 @@
       "id": "eucli-box",
       "name": "eucli-box",
       "description": "eucli-AI agent 内核",
-      "version": "0.1.48",
+      "version": "0.1.49",
       "icon": {
         "type": "data",
         "dataUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJldWNsaS1ib3giPgogIDxyZWN0IHg9IjYiIHk9IjYiIHdpZHRoPSI1MiIgaGVpZ2h0PSI1MiIgcng9IjE0IiBmaWxsPSIjOUZDOUMwIiAvPgogIDxnIGZpbGw9Im5vbmUiIHN0cm9rZT0iI0ZGRkZGRiIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPgogICAgPHBhdGggZD0iTTE4IDI1bDE0LTcgMTQgNy0xNCA3LTE0LTd6IiAvPgogICAgPHBhdGggZD0iTTE4IDI1djE0bDE0IDdWMzIiIC8+CiAgICA8cGF0aCBkPSJNNDYgMjV2MTRsLTE0IDciIC8+CiAgPC9nPgogIDxjaXJjbGUgY3g9IjI1IiBjeT0iMzUiIHI9IjIuNSIgZmlsbD0iI0ZGRkZGRiIgLz4KPC9zdmc+Cg=="
       },
       "platforms": {
         "windows": {
-          "downloadUrl": "https://github.com/eucli-projects/eucli-box/releases/download/veucli-box-0.1.48/eucli-box_0.1.48_windows-x64.zip",
-          "sha256": "0b426947a4bd78cb13781376eb0bc65a49bc1dc3579d9e804998dd33f70d1832",
-          "sizeBytes": 9595659
+          "downloadUrl": "https://github.com/eucli-projects/eucli-box/releases/download/veucli-box-0.1.49/eucli-box_0.1.49_windows-x64.zip",
+          "sha256": "12e95dfb5f9ab74b693448b0bb6d62fa4cce1da6f9e0db9ea34b8f357ae9ce04",
+          "sizeBytes": 9606758
         }
       },
       "commands": [],
@@ -722,6 +722,18 @@
               "downloadUrl": "https://github.com/eucli-projects/eucli-box/releases/download/veucli-box-0.1.48/eucli-box_0.1.48_windows-x64.zip",
               "sha256": "0b426947a4bd78cb13781376eb0bc65a49bc1dc3579d9e804998dd33f70d1832",
               "sizeBytes": 9595659
+            }
+          }
+        },
+        {
+          "version": "0.1.49",
+          "tag": "veucli-box-0.1.49",
+          "updatedAt": "2026-12-29T20:18:59.503Z",
+          "platforms": {
+            "windows": {
+              "downloadUrl": "https://github.com/eucli-projects/eucli-box/releases/download/veucli-box-0.1.49/eucli-box_0.1.49_windows-x64.zip",
+              "sha256": "12e95dfb5f9ab74b693448b0bb6d62fa4cce1da6f9e0db9ea34b8f357ae9ce04",
+              "sizeBytes": 9606758
             }
           }
         }
@@ -1199,7 +1211,7 @@
     }
   ],
   "catalogVersion": 2,
-  "generatedAt": "2026-12-29T20:08:55.276Z",
+  "generatedAt": "2026-12-29T20:18:59.503Z",
   "host": {
     "id": "fast-window",
     "name": "Fast Window",
