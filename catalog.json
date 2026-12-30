@@ -1188,6 +1188,22 @@
       ]
     },
     {
+      "type": "desktop-app",
+      "id": "folders",
+      "name": "收藏集",
+      "description": "收藏集 v5 应用，支持收藏文件夹、网址、文件、分组与桌面视图",
+      "version": "0.1.31",
+      "icon": {
+        "type": "data",
+        "dataUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJGb2xkZXJzIj4KICA8cmVjdCB4PSI2IiB5PSI2IiB3aWR0aD0iNTIiIGhlaWdodD0iNTIiIHJ4PSIxNCIgZmlsbD0iI0Q5QzBBOSIgLz4KICA8ZyBmaWxsPSJub25lIiBzdHJva2U9IiNGRkZGRkYiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj4KICAgIDxwYXRoIGQ9Ik0xNiAyNGgxNGw0IDRoMTR2MjJIMTZ6IiAvPgogICAgPHBhdGggZD0iTTE2IDI0di00aDE0bDQgNCIgLz4KICA8L2c+Cjwvc3ZnPgo="
+      },
+      "platforms": {
+        "windows": {
+          "downloadUrl": "https://github.com/eucli-projects/folders/releases/download/vfolders-0.1.31/folders-0.1.31-windows.zip",
+          "sha256": "50fff93cd40ecc2429da1501fb08211e9cd5745248aa2f3524955aea65524b25",
+          "sizeBytes": 7810267
+        }
+      },
       "commands": [
         {
           "id": "open-settings",
@@ -1202,22 +1218,6 @@
           "title": "打开收藏集"
         }
       ],
-      "description": "收藏集 v5 应用，支持收藏文件夹、网址、文件、分组与桌面视图",
-      "icon": {
-        "dataUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJGb2xkZXJzIj4KICA8cmVjdCB4PSI2IiB5PSI2IiB3aWR0aD0iNTIiIGhlaWdodD0iNTIiIHJ4PSIxNCIgZmlsbD0iI0Q5QzBBOSIgLz4KICA8ZyBmaWxsPSJub25lIiBzdHJva2U9IiNGRkZGRkYiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj4KICAgIDxwYXRoIGQ9Ik0xNiAyNGgxNGw0IDRoMTR2MjJIMTZ6IiAvPgogICAgPHBhdGggZD0iTTE2IDI0di00aDE0bDQgNCIgLz4KICA8L2c+Cjwvc3ZnPgo=",
-        "type": "data"
-      },
-      "id": "folders",
-      "name": "收藏集",
-      "platforms": {
-        "windows": {
-          "downloadUrl": "https://github.com/eucli-projects/folders/releases/download/vfolders-0.1.30/folders-0.1.30-windows.zip",
-          "sha256": "5d0afa5c3de02244eb4b6b903867427d3f8e3d6d62d581df25a7d81f6f8e7b1b",
-          "sizeBytes": 7600901
-        }
-      },
-      "type": "desktop-app",
-      "version": "0.1.30",
       "versions": [
         {
           "platforms": {
@@ -1230,12 +1230,24 @@
           "tag": "vfolders-0.1.30",
           "updatedAt": "2026-12-23T14:45:38.268Z",
           "version": "0.1.30"
+        },
+        {
+          "version": "0.1.31",
+          "tag": "vfolders-0.1.31",
+          "updatedAt": "2026-12-30T10:38:06.588Z",
+          "platforms": {
+            "windows": {
+              "downloadUrl": "https://github.com/eucli-projects/folders/releases/download/vfolders-0.1.31/folders-0.1.31-windows.zip",
+              "sha256": "50fff93cd40ecc2429da1501fb08211e9cd5745248aa2f3524955aea65524b25",
+              "sizeBytes": 7810267
+            }
+          }
         }
       ]
     }
   ],
   "catalogVersion": 2,
-  "generatedAt": "2026-12-29T22:03:55.649Z",
+  "generatedAt": "2026-12-30T10:38:06.588Z",
   "host": {
     "id": "fast-window",
     "name": "Fast Window",
