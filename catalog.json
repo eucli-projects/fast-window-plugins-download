@@ -1391,19 +1391,47 @@
     }
   ],
   "catalogVersion": 2,
-  "generatedAt": "2026-12-30T18:23:06.303Z",
+  "generatedAt": "2026-12-30T19:28:32.320Z",
   "host": {
     "id": "fast-window",
     "name": "Fast Window",
+    "version": "1.10.1",
     "platforms": {
       "windows": {
-        "downloadUrl": "https://github.com/eucli-projects/fast-window/releases/download/vhost-1.10.0/fast-window-1.10.0-windows-x64.msi",
         "installerType": "msi",
-        "sha256": "24509a66c2e11bf7bb6da13c1c3c5ce63e85cf26ceec5953573223bfd487c022",
-        "sizeBytes": 3801088
+        "downloadUrl": "https://github.com/eucli-projects/fast-window/releases/download/vhost-1.10.1/fast-window-1.10.1-windows-x64.msi",
+        "sha256": "b5cb948cd27ea45c8a58aa966870d0e819a80f2484c80d74eb45495fd7d74f49",
+        "sizeBytes": 3756032
       }
     },
-    "version": "1.10.0"
+    "versions": [
+      {
+        "id": "fast-window",
+        "name": "Fast Window",
+        "platforms": {
+          "windows": {
+            "downloadUrl": "https://github.com/eucli-projects/fast-window/releases/download/vhost-1.10.0/fast-window-1.10.0-windows-x64.msi",
+            "installerType": "msi",
+            "sha256": "24509a66c2e11bf7bb6da13c1c3c5ce63e85cf26ceec5953573223bfd487c022",
+            "sizeBytes": 3801088
+          }
+        },
+        "version": "1.10.0"
+      },
+      {
+        "version": "1.10.1",
+        "publishedAt": "2026-12-30T19:28:32.320Z",
+        "releaseUrl": "https://github.com/eucli-projects/fast-window/releases/tag/vhost-1.10.1",
+        "platforms": {
+          "windows": {
+            "installerType": "msi",
+            "downloadUrl": "https://github.com/eucli-projects/fast-window/releases/download/vhost-1.10.1/fast-window-1.10.1-windows-x64.msi",
+            "sha256": "b5cb948cd27ea45c8a58aa966870d0e819a80f2484c80d74eb45495fd7d74f49",
+            "sizeBytes": 3756032
+          }
+        }
+      }
+    ]
   },
   "plugins": []
 }
