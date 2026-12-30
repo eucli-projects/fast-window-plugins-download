@@ -321,16 +321,16 @@
       "id": "hypercortex",
       "name": "HyperCortex",
       "description": "HyperCortex v5 知识库、笔记与附件工作台",
-      "version": "0.4.27",
+      "version": "0.4.28",
       "icon": {
         "type": "data",
         "dataUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDY0IDY0Ij4KICA8cmVjdCB4PSI2IiB5PSI4IiB3aWR0aD0iNTIiIGhlaWdodD0iNDgiIHJ4PSIxMCIgZmlsbD0iIzExMTgyNyIvPgogIDxwYXRoIGQ9Ik0xOCAyMmgyOE0xOCAzMmgyMk0xOCA0MmgyNiIgc3Ryb2tlPSIjRTVFN0VCIiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgogIDxjaXJjbGUgY3g9IjQ4IiBjeT0iMTgiIHI9IjYiIGZpbGw9IiNGNTlFMEIiLz4KPC9zdmc+Cg=="
       },
       "platforms": {
         "windows": {
-          "downloadUrl": "https://github.com/eucli-projects/hypercortex/releases/download/vhypercortex-0.4.27/hypercortex-0.4.27-windows.zip",
-          "sha256": "da1e47277679f72d2d9d5a23a73968a3cfeb8882aaf2b759f5105311572afc80",
-          "sizeBytes": 42091300
+          "downloadUrl": "https://github.com/eucli-projects/hypercortex/releases/download/vhypercortex-0.4.28/hypercortex-0.4.28-windows.zip",
+          "sha256": "6bcba96ad1e94d13874cdefb661ec01ddf8aa8a936017e2de248d66a3f125315",
+          "sizeBytes": 42093292
         }
       },
       "commands": [
@@ -509,6 +509,18 @@
               "downloadUrl": "https://github.com/eucli-projects/hypercortex/releases/download/vhypercortex-0.4.27/hypercortex-0.4.27-windows.zip",
               "sha256": "da1e47277679f72d2d9d5a23a73968a3cfeb8882aaf2b759f5105311572afc80",
               "sizeBytes": 42091300
+            }
+          }
+        },
+        {
+          "version": "0.4.28",
+          "tag": "vhypercortex-0.4.28",
+          "updatedAt": "2026-12-30T18:23:06.303Z",
+          "platforms": {
+            "windows": {
+              "downloadUrl": "https://github.com/eucli-projects/hypercortex/releases/download/vhypercortex-0.4.28/hypercortex-0.4.28-windows.zip",
+              "sha256": "6bcba96ad1e94d13874cdefb661ec01ddf8aa8a936017e2de248d66a3f125315",
+              "sizeBytes": 42093292
             }
           }
         }
@@ -1379,7 +1391,7 @@
     }
   ],
   "catalogVersion": 2,
-  "generatedAt": "2026-12-30T18:03:04.888Z",
+  "generatedAt": "2026-12-30T18:23:06.303Z",
   "host": {
     "id": "fast-window",
     "name": "Fast Window",
