@@ -93,16 +93,16 @@
       "id": "agent-deck",
       "name": "Agent Deck",
       "description": "多 Agent 调度服务端（eucli-agent-scheduler）桌面可视化视窗",
-      "version": "0.1.6",
+      "version": "0.1.7",
       "icon": {
         "type": "data",
         "dataUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJBZ2VudCBEZWNrIj4KICA8cmVjdCB4PSI2IiB5PSI2IiB3aWR0aD0iNTIiIGhlaWdodD0iNTIiIHJ4PSIxNCIgZmlsbD0iI0Q0OThBRCIgLz4KICA8cmVjdCB4PSIxNC41IiB5PSIxNyIgd2lkdGg9IjM1IiBoZWlnaHQ9IjMwIiByeD0iNiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjRkZGRkZGIiBzdHJva2Utd2lkdGg9IjMuNiIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgLz4KICA8cGF0aCBkPSJNMjYgMTd2MzAiIHN0cm9rZT0iI0ZGRkZGRiIgc3Ryb2tlLXdpZHRoPSIzLjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgLz4KICA8cGF0aCBkPSJNMTkgMjVoM00xOSAzMmgzTTE5IDM5aDMiIHN0cm9rZT0iI0ZGRkZGRiIgc3Ryb2tlLXdpZHRoPSIzLjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgLz4KICA8cGF0aCBkPSJNMzggMjMuNUw0MCAyOS44TDQ2IDMyTDQwIDM0LjJMMzggNDAuNUwzNiAzNC4yTDMwIDMyTDM2IDI5LjhaIiBmaWxsPSIjRkZGRkZGIiAvPgo8L3N2Zz4K"
       },
       "platforms": {
         "windows": {
-          "downloadUrl": "https://github.com/eucli-projects/agent-deck/releases/download/vagent-deck-0.1.6/agent-deck-0.1.6-windows.zip",
-          "sha256": "812e1b15025c5834830c6e32883f1d34f43dc5667c4caff65f39aed9d4884012",
-          "sizeBytes": 7652533
+          "downloadUrl": "https://github.com/eucli-projects/agent-deck/releases/download/vagent-deck-0.1.7/agent-deck-0.1.7-windows.zip",
+          "sha256": "3f167228f0e013fba1c96af7422db9c1444afc0db70095919d6e6c1d070dff07",
+          "sizeBytes": 7658217
         }
       },
       "commands": [
@@ -201,6 +201,18 @@
               "downloadUrl": "https://github.com/eucli-projects/agent-deck/releases/download/vagent-deck-0.1.6/agent-deck-0.1.6-windows.zip",
               "sha256": "812e1b15025c5834830c6e32883f1d34f43dc5667c4caff65f39aed9d4884012",
               "sizeBytes": 7652533
+            }
+          }
+        },
+        {
+          "version": "0.1.7",
+          "tag": "vagent-deck-0.1.7",
+          "updatedAt": "2026-12-31T13:50:51.390Z",
+          "platforms": {
+            "windows": {
+              "downloadUrl": "https://github.com/eucli-projects/agent-deck/releases/download/vagent-deck-0.1.7/agent-deck-0.1.7-windows.zip",
+              "sha256": "3f167228f0e013fba1c96af7422db9c1444afc0db70095919d6e6c1d070dff07",
+              "sizeBytes": 7658217
             }
           }
         }
@@ -1463,7 +1475,7 @@
     }
   ],
   "catalogVersion": 2,
-  "generatedAt": "2026-12-31T13:48:36.560Z",
+  "generatedAt": "2026-12-31T13:50:51.390Z",
   "host": {
     "id": "fast-window",
     "name": "Fast Window",
