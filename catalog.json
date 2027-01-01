@@ -679,6 +679,22 @@
       ]
     },
     {
+      "type": "desktop-app",
+      "id": "quick-bar",
+      "name": "Quick Bar",
+      "description": "划词助手 - 选中文字后弹出快捷操作浮动工具栏",
+      "version": "0.2.2",
+      "icon": {
+        "type": "data",
+        "dataUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjggMTI4IiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IlF1aWNrIEJhciI+CiAgPGRlZnM+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9ImJnIiB4MT0iMjAiIHkxPSIxNCIgeDI9IjEwOCIgeTI9IjExNiIgZ3JhZGllbnRVbml0cz0idXNlclNwYWNlT25Vc2UiPgogICAgICA8c3RvcCBzdG9wLWNvbG9yPSIjZjRmMGU2Ii8+CiAgICAgIDxzdG9wIG9mZnNldD0iMC41NiIgc3RvcC1jb2xvcj0iI2RjZTdkYyIvPgogICAgICA8c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiNhOWJkYWQiLz4KICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9ImNhcmQiIHgxPSIzMiIgeTE9IjM0IiB4Mj0iOTgiIHkyPSI5OCIgZ3JhZGllbnRVbml0cz0idXNlclNwYWNlT25Vc2UiPgogICAgICA8c3RvcCBzdG9wLWNvbG9yPSIjZmZmZGY3Ii8+CiAgICAgIDxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI2VlZjNlYSIvPgogICAgPC9saW5lYXJHcmFkaWVudD4KICAgIDxmaWx0ZXIgaWQ9InNoYWRvdyIgeD0iMTIiIHk9IjE0IiB3aWR0aD0iMTA0IiBoZWlnaHQ9IjEwNCIgY29sb3ItaW50ZXJwb2xhdGlvbi1maWx0ZXJzPSJzUkdCIiBmaWx0ZXJVbml0cz0idXNlclNwYWNlT25Vc2UiPgogICAgICA8ZmVEcm9wU2hhZG93IGR4PSIwIiBkeT0iNSIgc3RkRGV2aWF0aW9uPSI1IiBmbG9vZC1jb2xvcj0iIzRhNWQ0ZCIgZmxvb2Qtb3BhY2l0eT0iMC4xOCIvPgogICAgPC9maWx0ZXI+CiAgPC9kZWZzPgogIDxyZWN0IHg9IjEwIiB5PSIxMCIgd2lkdGg9IjEwOCIgaGVpZ2h0PSIxMDgiIHJ4PSIzMCIgZmlsbD0idXJsKCNiZykiLz4KICA8cGF0aCBkPSJNMzAgMzVoNjhjNi4xIDAgMTEgNC45IDExIDExdjQzYzAgNi4xLTQuOSAxMS0xMSAxMUgzMGMtNi4xIDAtMTEtNC45LTExLTExVjQ2YzAtNi4xIDQuOS0xMSAxMS0xMVoiIGZpbGw9InVybCgjY2FyZCkiIGZpbHRlcj0idXJsKCNzaGFkb3cpIi8+CiAgPHBhdGggZD0iTTM0IDU0aDM5TTM0IDY4aDYwTTM0IDgyaDMxIiBzdHJva2U9IiM1MzZiNTgiIHN0cm9rZS13aWR0aD0iNyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+CiAgPHBhdGggZD0iTTc4IDUyaDE4djE4SDc4eiIgZmlsbD0iI2Q4ZTZkNyIvPgogIDxwYXRoIGQ9Ik04MiA1NmgxME04MiA2NmgxMCIgc3Ryb2tlPSIjNmY4YjcyIiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgogIDxwYXRoIGQ9Ik04MyA5MWwxMCAxMCAxOC0yMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNmY4MjZiIiBzdHJva2Utd2lkdGg9IjgiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPgogIDxjaXJjbGUgY3g9Ijk4IiBjeT0iMzUiIHI9IjgiIGZpbGw9IiM3ZjlhODIiLz4KPC9zdmc+Cg=="
+      },
+      "platforms": {
+        "windows": {
+          "downloadUrl": "https://github.com/eucli-projects/quick-bar/releases/download/vquick-bar-0.2.2/quick-bar-0.2.2-windows.zip",
+          "sha256": "f002add19ae02fd9038f7598b899439d21d6b1224b2782671dd7487c7837a6e1",
+          "sizeBytes": 5745380
+        }
+      },
       "commands": [
         {
           "id": "open-settings",
@@ -689,22 +705,6 @@
           "title": "查看健康状态"
         }
       ],
-      "description": "划词助手 - 选中文字后弹出快捷操作浮动工具栏",
-      "icon": {
-        "dataUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjggMTI4IiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IlF1aWNrIEJhciI+CiAgPGRlZnM+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9ImJnIiB4MT0iMjAiIHkxPSIxNCIgeDI9IjEwOCIgeTI9IjExNiIgZ3JhZGllbnRVbml0cz0idXNlclNwYWNlT25Vc2UiPgogICAgICA8c3RvcCBzdG9wLWNvbG9yPSIjZjRmMGU2Ii8+CiAgICAgIDxzdG9wIG9mZnNldD0iMC41NiIgc3RvcC1jb2xvcj0iI2RjZTdkYyIvPgogICAgICA8c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiNhOWJkYWQiLz4KICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9ImNhcmQiIHgxPSIzMiIgeTE9IjM0IiB4Mj0iOTgiIHkyPSI5OCIgZ3JhZGllbnRVbml0cz0idXNlclNwYWNlT25Vc2UiPgogICAgICA8c3RvcCBzdG9wLWNvbG9yPSIjZmZmZGY3Ii8+CiAgICAgIDxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI2VlZjNlYSIvPgogICAgPC9saW5lYXJHcmFkaWVudD4KICAgIDxmaWx0ZXIgaWQ9InNoYWRvdyIgeD0iMTIiIHk9IjE0IiB3aWR0aD0iMTA0IiBoZWlnaHQ9IjEwNCIgY29sb3ItaW50ZXJwb2xhdGlvbi1maWx0ZXJzPSJzUkdCIiBmaWx0ZXJVbml0cz0idXNlclNwYWNlT25Vc2UiPgogICAgICA8ZmVEcm9wU2hhZG93IGR4PSIwIiBkeT0iNSIgc3RkRGV2aWF0aW9uPSI1IiBmbG9vZC1jb2xvcj0iIzRhNWQ0ZCIgZmxvb2Qtb3BhY2l0eT0iMC4xOCIvPgogICAgPC9maWx0ZXI+CiAgPC9kZWZzPgogIDxyZWN0IHg9IjEwIiB5PSIxMCIgd2lkdGg9IjEwOCIgaGVpZ2h0PSIxMDgiIHJ4PSIzMCIgZmlsbD0idXJsKCNiZykiLz4KICA8cGF0aCBkPSJNMzAgMzVoNjhjNi4xIDAgMTEgNC45IDExIDExdjQzYzAgNi4xLTQuOSAxMS0xMSAxMUgzMGMtNi4xIDAtMTEtNC45LTExLTExVjQ2YzAtNi4xIDQuOS0xMSAxMS0xMVoiIGZpbGw9InVybCgjY2FyZCkiIGZpbHRlcj0idXJsKCNzaGFkb3cpIi8+CiAgPHBhdGggZD0iTTM0IDU0aDM5TTM0IDY4aDYwTTM0IDgyaDMxIiBzdHJva2U9IiM1MzZiNTgiIHN0cm9rZS13aWR0aD0iNyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+CiAgPHBhdGggZD0iTTc4IDUyaDE4djE4SDc4eiIgZmlsbD0iI2Q4ZTZkNyIvPgogIDxwYXRoIGQ9Ik04MiA1NmgxME04MiA2NmgxMCIgc3Ryb2tlPSIjNmY4YjcyIiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgogIDxwYXRoIGQ9Ik04MyA5MWwxMCAxMCAxOC0yMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNmY4MjZiIiBzdHJva2Utd2lkdGg9IjgiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPgogIDxjaXJjbGUgY3g9Ijk4IiBjeT0iMzUiIHI9IjgiIGZpbGw9IiM3ZjlhODIiLz4KPC9zdmc+Cg==",
-        "type": "data"
-      },
-      "id": "quick-bar",
-      "name": "Quick Bar",
-      "platforms": {
-        "windows": {
-          "downloadUrl": "https://github.com/eucli-projects/quick-bar/releases/download/vquick-bar-0.2.1/quick-bar-0.2.1-windows.zip",
-          "sha256": "7ca16f36882c46f55d37fd4223c0222aeb64101adcd5f409a2f9f2c86e27b35b",
-          "sizeBytes": 5463600
-        }
-      },
-      "type": "desktop-app",
-      "version": "0.2.1",
       "versions": [
         {
           "platforms": {
@@ -717,6 +717,18 @@
           "tag": "vquick-bar-0.2.1",
           "updatedAt": "2026-12-23T14:45:38.268Z",
           "version": "0.2.1"
+        },
+        {
+          "version": "0.2.2",
+          "tag": "vquick-bar-0.2.2",
+          "updatedAt": "2027-01-01T16:21:24.246Z",
+          "platforms": {
+            "windows": {
+              "downloadUrl": "https://github.com/eucli-projects/quick-bar/releases/download/vquick-bar-0.2.2/quick-bar-0.2.2-windows.zip",
+              "sha256": "f002add19ae02fd9038f7598b899439d21d6b1224b2782671dd7487c7837a6e1",
+              "sizeBytes": 5745380
+            }
+          }
         }
       ]
     },
@@ -1663,7 +1675,7 @@
     }
   ],
   "catalogVersion": 2,
-  "generatedAt": "2027-01-01T16:20:49.789Z",
+  "generatedAt": "2027-01-01T16:21:24.246Z",
   "host": {
     "id": "fast-window",
     "name": "Fast Window",
