@@ -43,36 +43,32 @@
       ]
     },
     {
+      "type": "desktop-app",
+      "id": "ai-once",
+      "name": "AI Once",
+      "description": "一次性 AI 提问与 Prompt 工作流 v5 应用",
+      "version": "0.1.11",
+      "icon": {
+        "type": "data",
+        "dataUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJBSSBPbmNlIj4KICA8cmVjdCB4PSI2IiB5PSI2IiB3aWR0aD0iNTIiIGhlaWdodD0iNTIiIHJ4PSIxNCIgZmlsbD0iI0E5RDlDOSIgLz4KICA8ZyBmaWxsPSJub25lIiBzdHJva2U9IiNGRkZGRkYiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj4KICAgIDxwYXRoIGQ9Ik0zMiAxNHY2IiAvPgogICAgPHBhdGggZD0iTTI4IDE0aDgiIC8+CiAgICA8cmVjdCB4PSIxOCIgeT0iMjIiIHdpZHRoPSIyOCIgaGVpZ2h0PSIyNCIgcng9IjgiIC8+CiAgICA8cGF0aCBkPSJNMjQgMzBoMCIgLz4KICAgIDxwYXRoIGQ9Ik00MCAzMGgwIiAvPgogICAgPHBhdGggZD0iTTI2IDQwaDEyIiAvPgogIDwvZz4KICA8ZyBmaWxsPSIjRkZGRkZGIj4KICAgIDxjaXJjbGUgY3g9IjI0IiBjeT0iMzAiIHI9IjIuNSIgLz4KICAgIDxjaXJjbGUgY3g9IjQwIiBjeT0iMzAiIHI9IjIuNSIgLz4KICA8L2c+Cjwvc3ZnPgo="
+      },
+      "platforms": {
+        "windows": {
+          "downloadUrl": "https://github.com/eucli-projects/ai-once/releases/download/vai-once-0.1.11/ai-once-0.1.11-windows.zip",
+          "sha256": "b026baee6fa615ed7c7d0e37a3c9099c05877962d726b49ac4ea86d827a94103",
+          "sizeBytes": 6593740
+        }
+      },
       "commands": [
         {
           "id": "open-settings",
           "title": "打开 AI Once 设置"
         },
         {
-          "id": "ask-once",
-          "title": "一次性 AI 提问"
-        },
-        {
           "id": "new-prompt",
           "title": "新建一次性 Prompt"
         }
       ],
-      "description": "一次性 AI 提问与 Prompt 工作流 v5 应用",
-      "icon": {
-        "dataUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJBSSBPbmNlIj4KICA8cmVjdCB4PSI2IiB5PSI2IiB3aWR0aD0iNTIiIGhlaWdodD0iNTIiIHJ4PSIxNCIgZmlsbD0iI0E5RDlDOSIgLz4KICA8ZyBmaWxsPSJub25lIiBzdHJva2U9IiNGRkZGRkYiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj4KICAgIDxwYXRoIGQ9Ik0zMiAxNHY2IiAvPgogICAgPHBhdGggZD0iTTI4IDE0aDgiIC8+CiAgICA8cmVjdCB4PSIxOCIgeT0iMjIiIHdpZHRoPSIyOCIgaGVpZ2h0PSIyNCIgcng9IjgiIC8+CiAgICA8cGF0aCBkPSJNMjQgMzBoMCIgLz4KICAgIDxwYXRoIGQ9Ik00MCAzMGgwIiAvPgogICAgPHBhdGggZD0iTTI2IDQwaDEyIiAvPgogIDwvZz4KICA8ZyBmaWxsPSIjRkZGRkZGIj4KICAgIDxjaXJjbGUgY3g9IjI0IiBjeT0iMzAiIHI9IjIuNSIgLz4KICAgIDxjaXJjbGUgY3g9IjQwIiBjeT0iMzAiIHI9IjIuNSIgLz4KICA8L2c+Cjwvc3ZnPgo=",
-        "type": "data"
-      },
-      "id": "ai-once",
-      "name": "AI Once",
-      "platforms": {
-        "windows": {
-          "downloadUrl": "https://github.com/eucli-projects/ai-once/releases/download/vai-once-0.1.10/ai-once-0.1.10-windows.zip",
-          "sha256": "3d13533b0a264e8cd073534165927aa49e6282d990326ba7b4953f54d32c4eeb",
-          "sizeBytes": 6390552
-        }
-      },
-      "type": "desktop-app",
-      "version": "0.1.10",
       "versions": [
         {
           "platforms": {
@@ -85,6 +81,18 @@
           "tag": "vai-once-0.1.10",
           "updatedAt": "2026-12-23T14:45:38.268Z",
           "version": "0.1.10"
+        },
+        {
+          "version": "0.1.11",
+          "tag": "vai-once-0.1.11",
+          "updatedAt": "2027-01-01T16:20:49.789Z",
+          "platforms": {
+            "windows": {
+              "downloadUrl": "https://github.com/eucli-projects/ai-once/releases/download/vai-once-0.1.11/ai-once-0.1.11-windows.zip",
+              "sha256": "b026baee6fa615ed7c7d0e37a3c9099c05877962d726b49ac4ea86d827a94103",
+              "sizeBytes": 6593740
+            }
+          }
         }
       ]
     },
@@ -1655,7 +1663,7 @@
     }
   ],
   "catalogVersion": 2,
-  "generatedAt": "2027-01-01T16:19:16.734Z",
+  "generatedAt": "2027-01-01T16:20:49.789Z",
   "host": {
     "id": "fast-window",
     "name": "Fast Window",
