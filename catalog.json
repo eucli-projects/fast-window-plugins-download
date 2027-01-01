@@ -1643,17 +1643,17 @@
     }
   ],
   "catalogVersion": 2,
-  "generatedAt": "2027-01-01T13:37:26.672Z",
+  "generatedAt": "2027-01-01T14:35:53.056Z",
   "host": {
     "id": "fast-window",
     "name": "Fast Window",
-    "version": "2.1.2",
+    "version": "2.2.0",
     "platforms": {
       "windows": {
         "installerType": "msi",
-        "downloadUrl": "https://github.com/eucli-projects/fast-window/releases/download/vhost-2.1.2/fast-window-2.1.2-windows-x64.msi",
-        "sha256": "69d4f6ec6c1bce8cec11bc75c82919146a56f2db4bb722b179f7d722c5db15e0",
-        "sizeBytes": 2924544
+        "downloadUrl": "https://github.com/eucli-projects/fast-window/releases/download/vhost-2.2.0/fast-window-2.2.0-windows-x64.msi",
+        "sha256": "eb8d6592e735c533d307f72ab63eeac8edfdc66990198e09e52b36658e70b8e1",
+        "sizeBytes": 2932736
       }
     },
     "versions": [
@@ -1732,6 +1732,19 @@
             "downloadUrl": "https://github.com/eucli-projects/fast-window/releases/download/vhost-2.1.2/fast-window-2.1.2-windows-x64.msi",
             "sha256": "69d4f6ec6c1bce8cec11bc75c82919146a56f2db4bb722b179f7d722c5db15e0",
             "sizeBytes": 2924544
+          }
+        }
+      },
+      {
+        "version": "2.2.0",
+        "publishedAt": "2027-01-01T14:35:53.056Z",
+        "releaseUrl": "https://github.com/eucli-projects/fast-window/releases/tag/vhost-2.2.0",
+        "platforms": {
+          "windows": {
+            "installerType": "msi",
+            "downloadUrl": "https://github.com/eucli-projects/fast-window/releases/download/vhost-2.2.0/fast-window-2.2.0-windows-x64.msi",
+            "sha256": "eb8d6592e735c533d307f72ab63eeac8edfdc66990198e09e52b36658e70b8e1",
+            "sizeBytes": 2932736
           }
         }
       }
