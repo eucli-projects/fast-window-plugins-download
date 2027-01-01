@@ -1429,23 +1429,23 @@
       ]
     },
     {
-      "commands": [],
-      "description": "Fast Window v5 独立 App：收藏桌面（网址收藏 + 桌面图标 + 收纳夹）+ 内嵌浏览栈（网页窗口 + 视频倍速）",
-      "icon": {
-        "dataUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJ3ZWJ2aWV3Ij4KICA8cmVjdCB4PSI2IiB5PSI2IiB3aWR0aD0iNTIiIGhlaWdodD0iNTIiIHJ4PSIxNCIgZmlsbD0iI0E5QzZFMCIgLz4KICA8ZyBmaWxsPSJub25lIiBzdHJva2U9IiNGRkZGRkYiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj4KICAgIDxyZWN0IHg9IjE2IiB5PSIxNCIgd2lkdGg9IjMyIiBoZWlnaHQ9IjM2IiByeD0iNyIgLz4KICAgIDxwYXRoIGQ9Ik0xNiAyNGgzMiIgLz4KICAgIDxjaXJjbGUgY3g9IjMyIiBjeT0iMzciIHI9IjciIC8+CiAgICA8cGF0aCBkPSJNMjUgMzdoMTRNMjkgMzEuNWExMCAxMCAwIDAgMCAwIDExTTM1IDMxLjVhMTAgMTAgMCAwIDEgMCAxMSIgLz4KICA8L2c+Cjwvc3ZnPgo=",
-        "type": "data"
-      },
+      "type": "desktop-app",
       "id": "webview",
       "name": "webview",
+      "description": "Fast Window v5 独立 App：收藏桌面（网址收藏 + 桌面图标 + 收纳夹）+ 内嵌浏览栈（网页窗口 + 视频倍速）",
+      "version": "0.1.22",
+      "icon": {
+        "type": "data",
+        "dataUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJ3ZWJ2aWV3Ij4KICA8cmVjdCB4PSI2IiB5PSI2IiB3aWR0aD0iNTIiIGhlaWdodD0iNTIiIHJ4PSIxNCIgZmlsbD0iI0E5QzZFMCIgLz4KICA8ZyBmaWxsPSJub25lIiBzdHJva2U9IiNGRkZGRkYiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj4KICAgIDxyZWN0IHg9IjE2IiB5PSIxNCIgd2lkdGg9IjMyIiBoZWlnaHQ9IjM2IiByeD0iNyIgLz4KICAgIDxwYXRoIGQ9Ik0xNiAyNGgzMiIgLz4KICAgIDxjaXJjbGUgY3g9IjMyIiBjeT0iMzciIHI9IjciIC8+CiAgICA8cGF0aCBkPSJNMjUgMzdoMTRNMjkgMzEuNWExMCAxMCAwIDAgMCAwIDExTTM1IDMxLjVhMTAgMTAgMCAwIDEgMCAxMSIgLz4KICA8L2c+Cjwvc3ZnPgo="
+      },
       "platforms": {
         "windows": {
-          "downloadUrl": "https://github.com/eucli-projects/webview/releases/download/vwebview-0.1.21/webview-0.1.21-windows.zip",
-          "sha256": "2ed55418814f19bbec5af5ddeffe5bfe7b58770e8f4cdb0e775e29012e44e9ae",
-          "sizeBytes": 7565582
+          "downloadUrl": "https://github.com/eucli-projects/webview/releases/download/vwebview-0.1.22/webview-0.1.22-windows.zip",
+          "sha256": "97b869d3bf2bfcbc101f29c6712424986a5e2abc787febd947ae2558ac4a6eb6",
+          "sizeBytes": 7352099
         }
       },
-      "type": "desktop-app",
-      "version": "0.1.21",
+      "commands": [],
       "versions": [
         {
           "platforms": {
@@ -1458,6 +1458,18 @@
           "tag": "vwebview-0.1.21",
           "updatedAt": "2026-12-23T14:45:38.268Z",
           "version": "0.1.21"
+        },
+        {
+          "version": "0.1.22",
+          "tag": "vwebview-0.1.22",
+          "updatedAt": "2027-01-01T07:49:15.395Z",
+          "platforms": {
+            "windows": {
+              "downloadUrl": "https://github.com/eucli-projects/webview/releases/download/vwebview-0.1.22/webview-0.1.22-windows.zip",
+              "sha256": "97b869d3bf2bfcbc101f29c6712424986a5e2abc787febd947ae2558ac4a6eb6",
+              "sizeBytes": 7352099
+            }
+          }
         }
       ]
     },
@@ -1559,7 +1571,7 @@
     }
   ],
   "catalogVersion": 2,
-  "generatedAt": "2026-12-31T20:14:08.742Z",
+  "generatedAt": "2027-01-01T07:49:15.395Z",
   "host": {
     "id": "fast-window",
     "name": "Fast Window",
